@@ -1,0 +1,199 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="FreeLaunch 开源发售工具箱：需求验证、30天计划、净收款测算、AI执行指令与原创手册。"><title>FreeLaunch · 发售工作台</title><style>
+:root{color-scheme:light;--ink:#171b23;--muted:#69717d;--line:#e3e6eb;--bg:#f4f5f7;--accent:#243fda}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:2}nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:13px 22px;gap:18px;flex-wrap:wrap}nav a{color:var(--ink)}nav div{display:flex;gap:17px;flex-wrap:wrap;font-size:13px}.brand{font-size:19px;font-weight:800;letter-spacing:-.6px}main{max-width:1180px;margin:auto;padding:26px 22px 52px}section{scroll-margin-top:105px;margin-bottom:24px}.hero{background:#171b23;color:#fff;border-radius:20px;padding:clamp(24px,5vw,56px);display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px}.hero h1{font-size:clamp(40px,7vw,72px);line-height:1.04;letter-spacing:-3px;margin:10px 0}.hero h2{font-size:clamp(18px,3vw,25px);margin:0 0 12px}.hero p{color:#bfc6d2;max-width:620px;margin:0}.tag{font-size:11px;letter-spacing:2px;color:#aab7ff;font-weight:700}.hero a{background:white;color:#171b23;border-radius:10px;padding:12px 16px;font-weight:700;white-space:nowrap}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}.card h2{margin:0 0 5px;font-size:23px;letter-spacing:-.4px}.muted{color:var(--muted);font-size:13px;margin:4px 0 17px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.model{border:1px solid var(--line);border-radius:12px;background:#fff;padding:14px;text-align:left;cursor:pointer;display:block;min-height:118px;color:var(--ink)}.model[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.model strong{font-size:16px;display:block}.model small{display:block;color:var(--muted);font-size:12px;line-height:1.5;margin-top:5px}.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{font-size:13px;color:#4d5562;display:block}input:not([type=checkbox]),select,textarea{width:100%;background:#fafbfc;color:var(--ink);border:1px solid #dfe3e9;border-radius:8px;padding:10px;font:inherit;outline-offset:2px;margin-top:4px}button{font:inherit;border:0;border-radius:9px;padding:10px 14px;cursor:pointer;background:#e9ecf2;color:var(--ink);font-weight:650}button.primary{background:var(--accent);color:#fff}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.metric{background:#f4f5f7;padding:14px;border-radius:12px;min-height:92px;overflow-wrap:anywhere}.metric span{display:block;font-size:12px;color:var(--muted)}.metric strong{font-size:clamp(20px,3vw,31px);letter-spacing:-1px;font-variant-numeric:tabular-nums}.note{border-left:3px solid var(--accent);padding-left:11px;margin:14px 0;color:#4d5562;font-size:13px}.progress{height:8px;border-radius:10px;background:#e6e9ef;overflow:hidden;margin:8px 0}.progress div{height:100%;background:var(--accent);width:0;transition:width .2s}.day{display:grid;grid-template-columns:30px 45px 90px 1fr;gap:8px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}.day .desc{font-size:12px;color:var(--muted)}.day input,.check input{width:18px;height:18px;accent-color:var(--accent);margin-top:4px}.check{display:flex;gap:10px;align-items:flex-start;padding:8px 0;font-size:14px}.badge{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}textarea{min-height:150px;resize:vertical}details{border-top:1px solid var(--line);padding:14px 0}summary{font-weight:700;cursor:pointer}.document{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.8 inherit;font-family:inherit;font-size:13px;line-height:1.8;max-height:68vh;overflow:auto;padding:12px;background:#f8f9fb;border-radius:8px}footer{font-size:13px;color:var(--muted);text-align:center;padding:12px}#error{color:#a12825;font-size:13px}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}@media(max-width:760px){main{padding:16px 12px 30px}nav{padding:10px 14px}nav div{gap:10px}.hero{grid-template-columns:1fr;align-items:start}.hero a{justify-self:start}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.card{padding:17px}.day{grid-template-columns:24px 36px 1fr}.day .phase{display:none}.metric strong{font-size:25px}}@media print{header,.actions,.hero a{display:none}.card,.hero{break-inside:avoid}body{background:white}.document{max-height:none;overflow:visible}.hero{color:#171b23;background:#fff}.hero p{color:#333}}
+</style></head><body><header><nav><a class="brand" href="#top">FreeLaunch<span style="color:var(--accent)">.</span></a><div><a href="#models">模型</a><a href="#calc">测算</a><a href="#calendar">日历</a><a href="#ai">AI</a><a href="#docs">手册</a></div></nav></header><main id="top"><section class="hero"><div><div class="tag">OPEN SOURCE / V0.1</div><h1>FreeLaunch.</h1><h2>把发售变成可验证的商业系统。</h2><p>从需求验证到成交交付。八种发售模型、30 天执行计划、收入与产能测算、AI 发售官。完全离线使用，无需账号，无需 API Key。</p></div><a href="#calc">开始规划 →</a></section><section class="card" id="models"><h2>01 / 选择发售模型</h2><p class="muted">不是每个产品都值得大型发售。选择当前阶段最匹配的方式。</p><div class="grid" id="modelsList"></div></section><section class="card" id="calc"><h2>02 / 发售经济模型</h2><p class="muted">示例参数为假设。修改后实时计算；净收款不等于净利润。</p><div class="two"><div><div class="fields" id="inputs"></div><div class="actions"><button id="reset">恢复演示参数</button></div><p id="error" role="alert"></p></div><div><div class="metrics" id="metrics" aria-live="polite"></div><p class="note" id="calcNote"></p><p class="muted">计算方式：独立触达 × 意向率 × 合格率 × 付款率。订单向下取整，且受容量约束；全部订单预留变动成本，不包含税及其他固定开支。</p></div></div></section><section class="card" id="calendar"><h2>03 / 30 天发售日历</h2><p class="muted">勾选实际完成的任务。进度保存在当前浏览器；阶段门槛未达成时先调整，不必机械按天推进。</p><div><strong id="count">0 / 30</strong><div class="progress"><div id="bar"></div></div></div><label>筛选阶段<select id="filter"><option value="">全部阶段</option></select></label><div class="actions"><button id="exportCalendar" class="primary">导出 CSV</button><button id="clearProgress">清空进度</button></div><div id="days" style="margin-top:14px"></div></section><section class="card" id="ai"><h2>04 / AI 发售官</h2><p class="muted">生成可复制的执行指令，不自动发帖、发消息、操作付款。</p><div class="fields"><label>产品名称<input id="product" placeholder="例如：AI 醒觉社"></label><label>目标客户<input id="audience" placeholder="例如：希望用 AI 提效的创作者"></label><label>实际交付<input id="deliverable" placeholder="例如：工作流模板、每月答疑"></label><label>真实截止和退款说明<input id="terms" placeholder="未知可留空"></label></div><div class="actions"><button class="primary" id="generate">生成 AI 任务书</button><button id="exportPrompt">导出 Markdown</button></div><textarea id="prompt" aria-label="生成的 AI 任务书" readonly placeholder="点击生成，得到包含模型、任务、测算与风险的完整提示词。"></textarea></section><section class="card"><h2>05 / 发售前审查</h2><p class="muted">这不是形式化审批；有一项未解决，就不应扩大投放或开启不具备履约能力的收款。</p><div id="checks"></div></section><section id="docs" class="card"><h2>06 / 原创研究与实战手册</h2><p class="muted">完整离线可读，保留公开来源网址。原课程图片、正文、音频不在项目中。</p><details><summary>研究报告</summary><pre class="document"># 研究报告｜从脉冲式发售到 AI 原生发售
+
+核验日期：2026-11-28。范围：用户提供的 9 张封面和目录照片、公开书目、方法论作者公开文章、监管机构资料。没有取得任何一册教材的完整正文，也没有接触可审计的交易数据。以下区分 A（公开原始资料/官方目录）、B（第三方书目）、C（宣传/自述）和 I（原创推论）。
+
+## 1. 人物与业务演进
+
+| 证据 | 结论 | 等级 | 链接 |
+|---|---|---|---|
+| 电子工业出版社 2016 年书目 | 曹志（@智多星）署名《自明星营销方程式》，ISBN 9787121298882 | A | https://phei.com.cn/module/goods/wssd_content_comment.jsp?bookid=47540 |
+| 对外经济贸易大学图书馆书目 | 智多星《脉冲式发售》，团结出版社 2022，ISBN 9787512699052；摘要描述注意、兴趣、信任、欲望、行动 | A | https://opac.uibe.edu.cn/opac/book/76809bfd295d08da608a654fc5842c92 |
+| 豆瓣书目 | 《盘活》，人民邮电出版社 2025-11，ISBN 9787115662347，五种模型、存量再激活 | B | https://book.douban.com/subject/37819581/ |
+| 图书经销商作者介绍 | 称其为逍遥族创始人、本名曹志、2015–2023 课程收入累计 8000 万元、45 天创收 1800 万元 | C | https://abooks.com.tw/book_introduction/1773189.html |
+| 东方财富号推广文章 | 称其曾学习刘克亚、Jeff Walker 后进行了中国本土化；45 天 1800 万元 | C | https://caifuhao.eastmoney.com/news/20240412174603226624550 |
+| 用户照片 | 私域发售大师班 7.0、共读 SOP 等五册；页码、阶段及主题仅见部分目录 | A（对照片本身） | 未公开照片，避免未经授权再分发 |
+
+结论：作者笔名和出版史有书目支持；公司工商主体、当前实际经营、具体培训价格、收入/利润/退款、客户成功率、与海外导师的正式授权关系均未独立核实。行业头衔属于宣传定位，不能视为资格认证。宣传中“进账”“收入”“利润”并不等同。没有足够信息判断具体学员效果或课程性价比。
+
+商业模式推断 I：图书是低成本触达与认知入口；训练营、共读和直播用来组织体验；高客单课程与服务承接深度需求；方法论名称、案例和迭代版本形成品牌资产。该模式可以用于新产品，也可以对已有客户再激活，但每一步能否产生增量必须实验。
+
+## 2. 教材目录可见线索与工程化翻译
+
+| 可见资料主题 | FreeLaunch 的原创实现 | 需要验证 |
+|---|---|---|
+| 方案系统、发售系统 | 发售任务书、目标、定价、交付承诺、预算与责任人 | 实际成本和真实需求 |
+| 翻页式销售、预热、蓄能 | 连载价值内容、候补登记和需求访谈 | 完成率、意向、真实预约 |
+| 自我见证、客户见证、实操方法、愿景 | 产品演示、事实证据、试用和适用边界；受限制行业不得用违规推荐证明 | 体验完成率、核验记录 |
+| 成交主张、价格锚点、回报测算 | 公开价格、交付范围、成本敏感性与退款条款 | 付费意愿、真实预算、退款 |
+| 归属感、惊喜、场域 | 自愿社区、真实额外价值、支持网络 | 活跃与留存，不强制参与 |
+| 问卷、投票、取名 | 用户研究与共创，说明数据用途 | 偏差、是否代表购买者 |
+| 直播式、分销式、众筹式模型 | 透明演示、合规单层推荐、可退款或明确交付条件的预售 | 增量归因与实际履约 |
+| 共读发售 | 分阶段学习、实践、答疑与可选升级 | 学习结果、退款及交付能力 |
+
+目录缺少完整八种模型的所有章节，只有部分模型清楚可见；FreeLaunch 的八种模型是独立设计，不宣称与原书八种一一对应。目录中的心理按钮属于作者营销框架，不等同于科学验证过的心理学结论。对“人脑编程”等说法不作神经科学背书。
+
+共读目录：预告 3 天；售书标称 7–10 天（条目实际至第 11 天）；发货 4 天；共读 5–7 天；发售 3 天。渠道有社群、朋友圈、私聊、直播、会议。按标题合计 22–27 天，不是精确的全书日程。照片不提供所有执行细节、脚本正文和财务证明，不能据此推断。
+
+## 3. 国际方法论溯源
+
+- Jeff Walker 的 Product Launch Formula 首版于 2005 年推出（作者官网）；其公开四阶段为准备预热、价值预热、开放购买、关闭购买。预热内容展示机会、体验和解决方案。不同产品适配不同周期，无必要照抄频次。原文：https://jeffwalker.com/product-launch-process/ ；项目史：https://jeffwalker.com/blog/launch/product-launch-formula/ 。中国译本书目：https://opac.lib.uibe.edu.cn/opac/book/f3dfec2e2c5721be2db5080dd6ce9725 。公开推广文称本土化关系，但没有正式授权证明。
+- Paul Graham《Do Things that Don&#x27;t Scale》提出早期主动招募并深度服务用户；新产品不应过度依赖发布声势。https://paulgraham.com/ds.html
+- Strategyzer《Testing Business Ideas》强调通过行为实验减少商业模式不确定性。点赞不等于付费，付费也不等于续费。https://www.strategyzer.com/library/testing-business-ideas-book
+
+## 4. 第一性原理：一场发售为什么可能有效
+
+提出假设，而非已证明的因果结论：购买需要需求、能力、信任、清晰的价格与可接受的交付风险；连续内容有机会降低信息不对称；及时试用帮助客户理解价值；明确交付窗口可以协调客户时间和团队产能；复盘让下一轮减少浪费。
+
+从需求到现金的链条：去重触达 → 自愿留下意向 → 完成资格沟通 → 付费 → 履约 → 复购。各阶段分母必须明确，不得把粉丝量当作有效触达。比较活动前后的数据只是线索；若要估计增量，尽可能随机分组、保持价格与客群一致并预先定义指标。反例：产品体验差时，营销可能放大退款和差评；低价引流用户和后端目标客户不一致，可能浪费交付资源；短期限购可能把未来成交前移，并不代表总收入增长。
+
+## 5. 风险与正向改造
+
+不采用虚假限额、倒计时循环、假成交/假评价、夸大回报、羞辱客户、强制分享、付费入会发展下线等。价格和退款须透明，营销频次依据用户同意与平台规则，AI 输出必须由人核查。教育培训广告特别注意效果保证和推荐证明限制。
+
+- 中国市场监管总局《广告法》：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html
+- 美国 FTC 关于误导性倒计时、隐藏费用和取消障碍的公开说明：https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers
+
+## 6. 原创定位
+
+FreeLaunch 不替代以上书籍，不复制原课程讲义和案例文本。我们用公开原理构造独立的产品：可测试的任务清单、工具、漏斗模型、真实经营数据和人工审核边界。成功标准不是单次 GMV，而是扣除退款和可变成本后可重复的贡献利润，同时按时交付。
+</pre></details><details><summary>操作手册</summary><pre class="document"># FreeLaunch 实战手册
+
+适合有产品原型或可交付服务的人。没有产品时先走种子验证；没有流量时先访谈和找首批客户。不得把本手册的阈值当行业基准或收入承诺。
+
+## 一、七阶段执行系统
+
+| 阶段 | 建议日程 | 任务 | 验收门槛（初始实验值，按业务改） |
+|---|---|---|---|
+| 发现 | D1–D4 | 访谈、需求证据、现有替代方案、客群与排除条件 | 10 次有效访谈，至少 3 个独立重复需求 |
+| 验证 | D5–D8 | 设计最小可售服务、透明价格、样品、测试付费意愿 | 3 个真实付费试点或明确不通过；预售有交付与退款方案 |
+| 预热 | D9–D12 | 用可独立使用的内容讲问题、方法和样品；自愿候补 | 记录每条内容的独立触达、意向登记、问题 |
+| 体验 | D13–D18 | 短期体验、直播、共读、产品演示、答疑 | 检查体验完成、用户反馈和支持工作量 |
+| 成交 | D19–D21 | 正式报价、适用范围、完整合同/条款、付款核对 | 不超交付产能；不隐瞒限制或虚构稀缺 |
+| 履约 | D22–D28 | 交付起始里程碑、验收、售后、退款处理 | 每个订单有负责人、日期、验收标准；长周期继续履约 |
+| 复盘 | D29–D30 | 收款、退款、成本、归因、留存、投诉 | 核对现金；比较实验；决定继续/修改/停止 |
+
+停止条件：未找到重复需求、不足以覆盖可变成本、关键证据缺失、交付能力不足、退款异常或合规问题未解决。停止增加推广，不是放弃服务既有买家。
+
+## 二、八种原创发售路径
+
+| 模型 | 适用场景 | 最小执行 | 核心指标 | 风险与退出条件 |
+|---|---|---|---|---|
+| 种子验证 Seed | 尚未验证的工具、服务 | 访谈 10 人 → 3 个付费试点 → 人工履约 | 付费数、完成人数、单客成本 | 无付费证据则改产品，不盲目开发 |
+| 共学发售 Cohort | 教程、书籍、社区 | 免费手册 → 自愿共学 → 成果演示 → 可选进阶服务 | 到课、作业、支持成本、退款 | 低价用户与后端客户不匹配则拆开 |
+| 演示发售 Demo | SaaS、AI 工具 | 录制真实操作 → 公开 demo → 试用 → 报价 | 激活率、付费率、留存 | 核心流程失败则修复，不隐藏故障 |
+| 专题直播 Live | 内容创作者、零售 | 主题报名 → 实物或实际流程演示 → FAQ → 自愿购买 | 到场率、有效咨询、净收款 | 无实际演示能力不作性能保证 |
+| 存量再激活 Reactivation | 已有客户、旧产品 | 对同意接收的客户做需求回访 → 新价值说明 → 提供续费/升级选项 | 增量转化、续费率、退订 | 有退订立即停止；不把自然复购都算活动贡献 |
+| 单层推荐 Referral | 有满意客户、真实商品 | 清楚披露佣金 → 唯一归因码 → 成交及退款期后结算 | 增量订单、佣金/单、退款 | 禁止发展下线计酬、强制入会或虚构评价 |
+| 透明预售 Preorder | 书籍、硬件、新服务 | 明确规格、状态、时间与取消退款条件 → 小批量预售 | 有效订单、准时交付率 | 不能履约则停止收款并按约退款 |
+| 企业试点 B2B Pilot | 企业 AI 获客、FDE | 业务诊断 → 明确基线 → 小范围付费试点 → 验收 → 扩展 | 合格商机、签约/回款、项目贡献 | 无预算或验收人则不提前承诺规模 |
+
+## 三、产品任务书（只需一页）
+
+填写：目标客户（谁、有何场景）、痛点（当前如何解决）、结果（可验收交付物，不保证外部结果）、范围（含/不含）、证据（链接和授权）、定价（完整总价）、支持期限、退款条件、交付容量、开始日期、负责人。示例：给 10 位独立创作者建立选题/脚本/发布检查流程，交付 3 个可用模板与一次复盘；不保证涨粉和收益。
+
+从用户结果反推价格；不使用虚构原价。先找真实成本：工时×内部成本率、支付手续费、服务工具、渠道佣金、税务相关支出。前端价格可以为零，但免费入口也有时间与资源成本。高客单需要更强的适配验证和交付约束。
+
+## 四、四渠道日常 SOP
+
+| 渠道 | 预热/体验 | 开售/跟进 | 度量与边界 |
+|---|---|---|---|
+| X / Threads / 小红书 / 公众号 | 发布真实问题、原创免费内容、演示 | 清晰说明付费可选项及入口 | 去重访问/意向；遵守外链政策，商业合作披露 |
+| 微信朋友圈 | 真实研发进度、免费可用方法 | 完整价格、对象、范围、真实日期 | 咨询数；不发虚假到账截图 |
+| 微信群 / 社区 | 说明学习计划、提供模板与答疑 | 公开答疑和可选购买，不要求转发 | 参与/完成/退群；不刷屏、不公开隐私 |
+| 私聊 / 邮件 | 对自愿咨询的人做需求沟通 | 回答问题、发清晰报价；允许拒绝 | 有效会话、合格商机、退订；不群发骚扰 |
+| 直播 / 会议 | 演示、现场练习、说明失败条件 | 展示报价和合同要点，留答疑时段 | 去重到场、咨询、成交；不伪造弹幕订单 |
+
+### 原创内容模板
+
+1. 需求发现：谁遇到什么问题？过去尝试过什么？允许用户不回答。记录原话时先获同意。
+2. 方法展示：用一个可复现样例说明操作步骤、输入、输出、失败条件。给出免费入口。
+3. 体验邀请：我们计划在 [日期] 做 [主题]，范围 [范围]，有兴趣可自愿报名，不报名也可以使用免费手册。
+4. 正式报价：适合 [客群]；交付 [可验证项目]；周期 [真实日期]；总价 [金额]；不包含 [排除项]；退款 [条款]；付款入口 [真实渠道]。
+5. 私聊跟进：你之前提过 [需求]，我有一个方案可供参考。如果你愿意，我可以发详细交付内容；不合适不用回复。
+6. 截止提醒：本期 [日期] 开始，因此 [真实截止时间] 停止报名。你也可以继续使用免费资料，或者等后续批次。
+7. 售后：你的 [订单/交付项] 已进入 [进度]，计划 [日期] 验收。遇到问题请联系 [渠道]，退款按明确条款处理。
+
+## 五、计算与产能
+
+去重触达 × 自愿意向率 × 合格沟通率 × 付款率 = 理论订单；将其向下取整为计划订单，并受最大交付容量约束。
+
+流水 = 实际计划订单 × 单价；预计净收款 = 流水 × (1−预计退款率)；预计贡献利润 = 净收款 − 已预留的订单可变成本 − 本轮推广/固定活动费用。贡献利润不是会计净利润；税、其他固定成本、未完工义务、时间差均需要独立核算。即使退款也可能发生履约成本，所以保守地对全部订单预留可变成本。
+
+目标收入反算：目标净收款 / (单价×保留率) 向上取整为所需订单；除以全链路转化率并向上取整为去重触达需求。若最大交付容量不足，目标不可由本轮实现；不要增加营销强度来掩盖瓶颈。网站计算器以此为基础。
+
+## 六、实验与验收
+
+假设示例：与普通说明相比，实际演示使合格咨询率提高。随机分配同一客群至两组、保持报价和期间一致，提前登记主要指标和最小有意义的变化。记录每组触达和人数、置信区间或样本不足，避免在过程中反复选择有利指标。小样本探索只当方向性证据。观察增量、退款、投诉和工时，绝不只追求点击。
+
+复盘：收入从何而来？有无重复归因？哪些用户拒绝？承诺是否履约？退款为什么发生？下一轮只改一个主要变量。若采用 AI，人工先跑通一次再标准化，再自动生成草稿；触达、价格、付款和承诺都需要负责人授权。
+</pre></details><details><summary>AI Prompt</summary><pre class="document"># AI 发售 Prompt 工具箱
+
+所有提示默认输入去标识化信息。不得生成虚构客户见证、虚假订单、收入承诺、未证实数字或骚扰性私信。缺失的价格、产品、日期、证据明确标为待确认。对外发布前由人审阅。
+
+| 角色 | Prompt（复制后补充方括号） |
+|---|---|
+| 需求研究官 | 根据[匿名访谈]按需求、现有替代、付费信号、拒绝原因编码；给出证据原句编号和未知项，不捏造访谈。设计下一批 5 个开放问题。 |
+| 产品经理 | 将[客户需求]转成最小可售产品：交付物、边界、周期、验收标准、实际成本、最大容量、停止条件；列出需核验假设。 |
+| 定价分析 | 用[价格/成本/退款/容量]生成保守、中性、乐观情景，明确分母和公式，标记产能不足；不要承诺利润。 |
+| 内容编辑 | 针对[客群]生成三条可独立使用的内容：需求、操作样例、产品介绍。引用真实来源，不伪造案例，注明可选付费。 |
+| 社群运营 | 根据[日期/主题/人数/同意范围]制作每天任务、答疑、资料链接、可选练习；不要求转发、拉人或购买。 |
+| 销售辅助 | 根据[客户主动咨询、公开服务说明]写简短响应，说明范围和价格，问一个适配问题，接受拒绝；不自动发送。 |
+| 履约官 | 将[真实订单清单]映射至负责人、交付日期、验收证据、风险和退款处理；不得公开个人信息。 |
+| 复盘官 | 核对去重触达、意向、沟通、付款、退款、成本、履约；区分事实/假设/数据缺失；列出一个优先实验。 |
+| 审核官 | 对[草稿]逐条核对证据、适用对象、总价、退款、真实截止、隐私及行业限制；标记禁止发布的内容并给替代措辞。 |
+
+## 编排
+
+研究 → 产品 → 定价/容量 → 内容/活动 → 人工审核 → 负责人发布 → 销售辅助 → 履约 → 对账复盘。只有审核、预算、交付负责人都确认，才进入下一阶段。缺数据不自动编造。默认不连接任何平台发送消息、不处理收款、不访问联系人。
+</pre></details><details><summary>审核清单</summary><pre class="document"># 发售前审核与履约检查
+
+- [ ] 证明材料真实、来源可追溯，有必要的授权，并适用于该行业；不得将模拟数字写成实绩。
+- [ ] 培训类广告不承诺效果，不使用法律禁止的推荐、证明。具体活动以适用地区和平台规则为准。
+- [ ] 完整总价、必需费用、实际范围、限制、履约日期、售后、取消和退款路径明确。
+- [ ] 稀缺与截止基于真实产能或日期；不循环倒计时、不伪造订单/评价/库存。
+- [ ] 预售明确尚未交付、资金与退款风险和具体时间；超出容量停止接单。
+- [ ] 单层推广如有佣金须披露且根据真实交易结算；不发展下线、不收取资格费换取收益权。
+- [ ] 只联系主动咨询或明确订阅者，尊重退订；个人数据最少化、限制访问与留存。
+- [ ] AI 文案经人工校验，不能自动发送、自动修改报价或处理退款。
+- [ ] 确认实际收款账本、发票/税务与合同约定；售后负责人和验收指标已确定。
+
+参考：中国《广告法》第4、8、24、25、28条：https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_5474cf75173c45d6a0379730fb4e8d97.html ；FTC dark patterns：https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers 。本清单不是法律意见。
+</pre></details><details><summary>醒觉社示例</summary><pre class="document"># 首期试点示例｜AI 醒觉社
+
+以下基于公开服务定位构造规划示例；所有数量、转化率为假设，不是历史业绩。价格为演示输入，正式销售前由负责人复核。
+
+入口：FreeToken 与其他原创开源手册免费使用，无需加微信；用户自愿报名「AI 工具到业务」共学活动。体验：分享一次真实工作流、参与者自行完成一个可运行的小项目、提供答疑。正式发售：AI 醒觉社（400 元/年示例价，具体会员权益须确认）；400 元单次咨询；4500 元陪跑（不同服务的节数、周期与边界须在对应报价中独立说明）。不同产品按客户需求推荐，不强制逐级购买。
+
+第一轮只选择一个主产品：醒觉社。计划 1000 独立触达、10% 自愿意向、60% 合格沟通、20% 付款、5% 退款；计划 12 单、流水 4800 元、预计净收款 4560 元。假设每单变动成本 100 元、活动费用 500 元，预计贡献 2860 元（不含税和其余固定成本）。该数字不是预测，更不是承诺。若支持容量小于 12 人则按容量接单。
+
+第一轮优先验证：用户愿意为持续学习支持而付费，还是只对免费工具感兴趣？主指标为真实付款和 30 天活跃；监测退款、退出、支持工时。访谈 10 人后再确定权益。提供免费手册，不以阅读或加入社区为购买前提。
+
+后续可分开测试：1) AI+IP 陪跑，用真实可验收产出；2) 企业 AI 获客，先做付费小范围试点，基线、数据来源、验收人和范围写入合同，不承诺客户收入。高客单绝不能以无限人力为前提。企业线索与个人会员分别统计。
+</pre></details></section></main><footer>FreeLaunch v0.1 · AI 酋长 Andy · <a href="https://metaver.vip/">metaver.vip</a> · 微信 AIPMAndy · <a href="https://github.com/AIPMAndy">GitHub</a> · MIT / CC BY 4.0</footer><script>(function(root){
+'use strict';
+const num=(v)=>Number(v);
+function calculate(x){
+  const keys=['reach','intent','qualified','pay','price','refund','unitCost','fixed','capacity','target'];
+  const a=Object.fromEntries(keys.map(k=>[k,num(x[k])]));
+  if(keys.some(k=>x[k]===null||x[k]===undefined||String(x[k]).trim()===''||!Number.isFinite(a[k])||a[k]<0))throw Error('请输入有效的非负数字');
+  if(['intent','qualified','pay','refund'].some(k=>a[k]>100))throw Error('比例必须在 0–100 之间');
+  if(!Number.isInteger(a.capacity)||!Number.isInteger(a.reach))throw Error('人数必须为整数');
+  const rate=a.intent/100*a.qualified/100*a.pay/100;
+  const expected=a.reach*rate, planned=Math.min(Math.floor(expected+1e-9),a.capacity);
+  const gross=planned*a.price, net=gross*(1-a.refund/100), contribution=net-planned*a.unitCost-a.fixed;
+  const unitNet=a.price*(1-a.refund/100);
+  const needed=a.target===0?0:unitNet>0?Math.ceil(a.target/unitNet):null;
+  const requiredReach=needed===0?0:needed!==null&&rate>0?Math.ceil(needed/rate):null;
+  return {rate,expected,planned,gross,net,contribution,needed,requiredReach,capacityGap:needed===null?null:Math.max(0,needed-a.capacity)};
+}
+function csv(rows){return rows.map(row=>row.map(v=>'"'+String(v??'').replace(/^[=+\-@\t\r]/,"'$&").replace(/"/g,'""')+'"').join(',')).join('\r\n');}
+const api={calculate,csv};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.FreeLaunch=api;
+})(typeof globalThis==='undefined'?this:globalThis);
+</script><script>
+'use strict';const PLAN=[{"day": 1, "phase": "发现", "task": "定义客群", "action": "写出目标用户、当前问题、可排除对象", "owner": "产品负责人", "proof": "一页任务书"}, {"day": 2, "phase": "发现", "task": "访谈邀请", "action": "邀请明确同意的目标用户，说明研究用途", "owner": "研究官", "proof": "访谈名单与同意记录"}, {"day": 3, "phase": "发现", "task": "访谈与记录", "action": "询问现有方案、时间成本、历史购买行为", "owner": "研究官", "proof": "匿名需求证据"}, {"day": 4, "phase": "发现", "task": "需求门槛", "action": "整理重复需求与拒绝理由，确定是否继续", "owner": "产品负责人", "proof": "继续或停止决定"}, {"day": 5, "phase": "验证", "task": "最小产品", "action": "明确交付物、周期与验收边界", "owner": "产品负责人", "proof": "最小产品说明"}, {"day": 6, "phase": "验证", "task": "成本与产能", "action": "核算工时、变动成本、交付上限", "owner": "运营负责人", "proof": "成本与产能表"}, {"day": 7, "phase": "验证", "task": "试点报价", "action": "向自愿意向者展示真实报价与退款条款", "owner": "销售负责人", "proof": "付费信号记录"}, {"day": 8, "phase": "验证", "task": "门槛复核", "action": "以真实订单或拒绝理由决定修改或继续", "owner": "项目负责人", "proof": "试点结果"}, {"day": 9, "phase": "预热", "task": "问题内容", "action": "原创内容说明目标问题和免费解决方法", "owner": "内容负责人", "proof": "发布草稿及来源"}, {"day": 10, "phase": "预热", "task": "操作演示", "action": "展示真实输入、输出、失败条件", "owner": "内容负责人", "proof": "可复现演示"}, {"day": 11, "phase": "预热", "task": "体验邀请", "action": "公开主题、时间、免费范围、自愿报名", "owner": "运营负责人", "proof": "报名页与说明"}, {"day": 12, "phase": "预热", "task": "数据审核", "action": "检查证据、授权、营销频次与名单同意", "owner": "审核负责人", "proof": "审批记录"}, {"day": 13, "phase": "体验", "task": "开营说明", "action": "讲清活动安排、退出方式与资料", "owner": "运营负责人", "proof": "开营材料"}, {"day": 14, "phase": "体验", "task": "实操一", "action": "展示一个可实际完成的操作", "owner": "交付负责人", "proof": "练习与结果"}, {"day": 15, "phase": "体验", "task": "答疑", "action": "收集真实问题并修订 FAQ", "owner": "交付负责人", "proof": "问题记录"}, {"day": 16, "phase": "体验", "task": "实操二", "action": "让参与者独立试用或完成练习", "owner": "交付负责人", "proof": "完成率与反馈"}, {"day": 17, "phase": "体验", "task": "适配沟通", "action": "仅回答主动咨询，记录产品适配与限制", "owner": "销售负责人", "proof": "合格咨询数"}, {"day": 18, "phase": "体验", "task": "产品评审", "action": "核对价款、容量、条款、交付准备", "owner": "项目负责人", "proof": "开售或停止审批"}, {"day": 19, "phase": "成交", "task": "正式报价", "action": "公布完整报价、交付范围与真实期限", "owner": "销售负责人", "proof": "报价页"}, {"day": 20, "phase": "成交", "task": "开放答疑", "action": "解答适配、合同、退款等实际问题", "owner": "销售负责人", "proof": "FAQ 与咨询记录"}, {"day": 21, "phase": "成交", "task": "收款核对", "action": "按真实截止结束本批；停止超容量接单", "owner": "运营负责人", "proof": "订单与收款对账"}, {"day": 22, "phase": "履约", "task": "启动交付", "action": "分配每个订单的责任人、日期和验收项", "owner": "交付负责人", "proof": "履约台账"}, {"day": 23, "phase": "履约", "task": "交付一", "action": "提供首个承诺的可用交付物", "owner": "交付负责人", "proof": "验收证据"}, {"day": 24, "phase": "履约", "task": "回访", "action": "确认用户是否可以实际使用交付物", "owner": "交付负责人", "proof": "问题与改进项"}, {"day": 25, "phase": "履约", "task": "处理异常", "action": "处理交付故障与退款申请", "owner": "售后负责人", "proof": "异常记录"}, {"day": 26, "phase": "履约", "task": "交付二", "action": "完成下一个承诺里程碑", "owner": "交付负责人", "proof": "验收记录"}, {"day": 27, "phase": "履约", "task": "售后安排", "action": "公布支持期限与后续联系渠道", "owner": "售后负责人", "proof": "售后安排"}, {"day": 28, "phase": "履约", "task": "核验剩余工作", "action": "确认未履约义务和后续时间表", "owner": "项目负责人", "proof": "剩余工作台账"}, {"day": 29, "phase": "复盘", "task": "财务对账", "action": "核对流水、退款、成本、渠道归因和工时", "owner": "数据负责人", "proof": "真实净收款和贡献"}, {"day": 30, "phase": "复盘", "task": "决策", "action": "复盘用户结果，选择一个主要变量实验", "owner": "项目负责人", "proof": "继续、修改或停止"}],MODELS=[["种子验证", "未验证产品", "10 次访谈 → 小批付费试点 → 真实验收"], ["共学发售", "书籍 / 社区 / 教程", "免费资料 → 自愿共学 → 可选进阶"], ["演示发售", "软件 / AI 工具", "真实 Demo → 试用 → 透明报价"], ["专题直播", "个人 IP / 实物产品", "主题报名 → 演示答疑 → 自愿购买"], ["存量再激活", "老客户 / 已有产品", "同意回访 → 新价值说明 → 续费选项"], ["单层推荐", "真实满意客户", "披露佣金 → 真实成交 → 结算"], ["透明预售", "新产品 / 书籍", "规格与状态 → 交付计划 → 小批预售"], ["企业试点", "企业服务 / FDE", "诊断 → 付费试点 → 验收 → 扩展"]],CHECKS=["证据真实、取得必要授权、适用行业规则", "完整价格、范围、退款和支持期限明确", "真实名额与截止日期，不虚构成交", "仅接触自愿咨询/订阅用户，尊重退出", "已验证支付方式和交付容量", "预售明确状态、交付与退款安排", "AI 草稿人工审核，不自动群发或收款", "订单有责任人、验收标准与售后路径"];const $=id=>document.getElementById(id);const store=(k,v)=>{try{localStorage.setItem('freelaunch.'+k,JSON.stringify(v))}catch{}};const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('freelaunch.'+k))??d}catch{return d}};let selected=load('model',1);if(!Number.isInteger(selected)||selected<0||selected>=MODELS.length)selected=1;let done=new Set(load('done',[])),checked=new Set(load('checks',[]));const specs=[['reach','独立触达人数',1000,1],['intent','自愿意向率 %',10,.1],['qualified','合格沟通率 %',60,.1],['pay','付款率 %',20,.1],['price','单价 ¥',400,.01],['refund','预计退款率 %',5,.1],['unitCost','每单变动成本 ¥',100,.01],['fixed','活动固定成本 ¥',500,.01],['capacity','最大可交付订单',30,1],['target','目标净收款 ¥',10000,.01]];const vals=()=>Object.fromEntries(specs.map(([k])=>[k,$(k).value]));const defaults=Object.fromEntries(specs.map(([k,l,v])=>[k,v]));const format=x=>x===null?'不可达':Number(x).toLocaleString('zh-CN',{maximumFractionDigits:2});const money=x=>'¥'+format(x);const saved=load('values',defaults);for(const [k,label,v,step] of specs){const l=document.createElement('label');l.textContent=label;const i=document.createElement('input');i.id=k;i.type='number';i.min='0';i.step=step;i.value=saved[k]??v;if(['intent','qualified','pay','refund'].includes(k))i.max=100;i.addEventListener('input',renderCalc);l.append(i);$('inputs').append(l)}
+function renderModels(){ $('modelsList').replaceChildren();MODELS.forEach((m,i)=>{let b=document.createElement('button');b.className='model';b.setAttribute('aria-pressed',i===selected);let s=document.createElement('strong');s.textContent=m[0];let t=document.createElement('small');t.textContent=m[1]+' · '+m[2];b.append(s,t);b.onclick=()=>{selected=i;store('model',i);renderModels()};$('modelsList').append(b)})}
+function renderCalc(){let x;try{x=FreeLaunch.calculate(vals());$('error').textContent='';store('values',vals())}catch(e){$('error').textContent=e.message;$('metrics').replaceChildren();$('calcNote').textContent='修正数据后重新计算';return}const items=[['计划订单',format(x.planned)],['预计流水',money(x.gross)],['预计净收款',money(x.net)],['预计贡献利润',money(x.contribution)],['目标所需订单',format(x.needed)],['目标所需触达',format(x.requiredReach)]];$('metrics').replaceChildren();for(const [label,v] of items){const d=document.createElement('div');d.className='metric';const s=document.createElement('span');s.textContent=label;const q=document.createElement('strong');q.textContent=v;d.append(s,q);$('metrics').append(d)}$('calcNote').textContent=x.needed===null||x.requiredReach===null?'当前单价、退款率或转化率使目标不可达。':x.capacityGap>0?`目标比交付容量多 ${x.capacityGap} 单。先验证产能，不应超额收款。`:`理论订单 ${format(x.expected)}，计划 ${x.planned} 单；所有结果仅为情景测算。`}
+$('reset').onclick=()=>{for(const [k,l,v] of specs)$(k).value=v;renderCalc()};for(const phase of [...new Set(PLAN.map(p=>p.phase))]){const o=document.createElement('option');o.value=phase;o.textContent=phase;$('filter').append(o)}function progress(){let n=PLAN.filter(p=>done.has(p.day)).length;$('count').textContent=n+' / 30 已完成';$('bar').style.width=(n/30*100)+'%';store('done',[...done])}function renderDays(){$('days').replaceChildren();for(const p of PLAN.filter(p=>!$('filter').value||p.phase===$('filter').value)){const row=document.createElement('div');row.className='day';const cb=document.createElement('input');cb.type='checkbox';cb.checked=done.has(p.day);cb.setAttribute('aria-label','第'+p.day+'天 '+p.task);cb.onchange=()=>{cb.checked?done.add(p.day):done.delete(p.day);progress()};let day=document.createElement('b');day.textContent='D'+p.day;let ph=document.createElement('span');ph.className='phase';ph.textContent=p.phase;let body=document.createElement('div');let title=document.createElement('b');title.textContent=p.task;let desc=document.createElement('div');desc.className='desc';desc.textContent=p.action+' ｜ '+p.owner+' ｜ 验收：'+p.proof;body.append(title,desc);row.append(cb,day,ph,body);$('days').append(row)}progress()}$('filter').onchange=renderDays;$('clearProgress').onclick=()=>{if(confirm('清空本地 30 天完成记录？')){done.clear();renderDays()}};function download(name,content,type){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([content],{type}));a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}$('exportCalendar').onclick=()=>download('freelaunch-calendar.csv','\ufeff'+FreeLaunch.csv([['天','阶段','任务','操作','负责人','验收','完成'],...PLAN.map(p=>[p.day,p.phase,p.task,p.action,p.owner,p.proof,done.has(p.day)?'是':'否'])]),'text/csv;charset=utf-8');function renderChecks(){$('checks').replaceChildren();CHECKS.forEach((t,i)=>{const l=document.createElement('label');l.className='check';const cb=document.createElement('input');cb.type='checkbox';cb.checked=checked.has(i);cb.onchange=()=>{cb.checked?checked.add(i):checked.delete(i);store('checks',[...checked])};l.append(cb,document.createTextNode(t));$('checks').append(l)})}function generate(){let x;try{x=FreeLaunch.calculate(vals())}catch(e){$('prompt').value='请先修正测算参数：'+e.message;return false}let fields=['product','audience','deliverable','terms'].map(k=>$(k).value.trim()||'待确认');$('prompt').value=`# FreeLaunch 发售任务书\n产品：${fields[0]}\n客群：${fields[1]}\n交付：${fields[2]}\n真实截止与退款：${fields[3]}\n模型：${MODELS[selected][0]}\n参数（假设）：${JSON.stringify(vals())}\n计划订单：${x.planned}；预计净收款：${format(x.net)}；贡献：${format(x.contribution)}；容量缺口：${format(x.capacityGap)}。\n\n你是发售项目经理。先验证需求、真实付费、成本和交付能力。将以下计划转成有责任人和验收标准的行动表，逐阶段检查是否应停止。所有缺失事实标为待确认，不虚构证据、订单、业绩、价格、期限。禁止群发骚扰或强制转发，不自动发布、收款。给出原创渠道草稿、退款条款待核验项、风险和复盘指标，由人审批。\n\n${PLAN.map(p=>`D${p.day} ${p.phase}｜${p.task}：${p.action}（${p.owner}；验收：${p.proof}）`).join('\n')}`;return true}$('generate').onclick=generate;$('exportPrompt').onclick=()=>{if(generate())download('freelaunch-ai-brief.md',$('prompt').value,'text/markdown;charset=utf-8')};renderModels();renderCalc();renderDays();renderChecks();
+</script></body></html>
