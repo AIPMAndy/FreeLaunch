@@ -9,7 +9,7 @@ assert before==(root/"index.html").read_bytes(), "Generated page is stale"
 with sync_playwright() as p:
     browser=p.chromium.launch()
     for width in (360,390,1280):
-        ctx=browser.new_context(viewport={"width":width,"height":900},reduced_motion="reduce",accept_downloads=True)
+        ctx=browser.new_context(locale='zh-CN',viewport={"width":width,"height":900},reduced_motion="reduce",accept_downloads=True)
         page=ctx.new_page()
         errors=[]
         page.on("pageerror",lambda err:errors.append(str(err)))
@@ -22,7 +22,7 @@ with sync_playwright() as p:
         footer=page.locator("#brand-contact")
         expect(footer.locator("#wechat-id")).to_have_text("AIPMAndy")
         expect(footer.locator("#wechat-id")).to_be_visible()
-        for url in ("https://metaver.vip/","https://www.a6no1.cn/","https://metaver.vip/services"):
+        for url in ("https://x.com/AIPMAndy","https://metaver.vip/","https://www.a6no1.cn/","https://metaver.vip/services"):
             expect(footer.locator(f'a[href="{url}"]')).to_be_visible()
         page.evaluate("() => {Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText:async v=>{window.__copied=v}}})}")
         footer.locator("#copy-wechat").click()

@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="FreeLaunch 开源发售工具箱：需求验证、30天计划、净收款测算、AI执行指令与原创手册。"><title>FreeLaunch · 发售工作台</title><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>
 :root{color-scheme:light;--ink:#171b23;--muted:#69717d;--line:#e3e6eb;--bg:#f4f5f7;--accent:#243fda}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:2}nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:13px 22px;gap:18px;flex-wrap:wrap}nav a{color:var(--ink)}nav div{display:flex;gap:17px;flex-wrap:wrap;font-size:13px}.brand{font-size:19px;font-weight:800;letter-spacing:-.6px}main{max-width:1180px;margin:auto;padding:26px 22px 52px}section{scroll-margin-top:105px;margin-bottom:24px}.hero{background:#171b23;color:#fff;border-radius:20px;padding:clamp(24px,5vw,56px);display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px}.hero h1{font-size:clamp(40px,7vw,72px);line-height:1.04;letter-spacing:-3px;margin:10px 0}.hero h2{font-size:clamp(18px,3vw,25px);margin:0 0 12px}.hero p{color:#bfc6d2;max-width:620px;margin:0}.tag{font-size:11px;letter-spacing:2px;color:#aab7ff;font-weight:700}.hero a{background:white;color:#171b23;border-radius:10px;padding:12px 16px;font-weight:700;white-space:nowrap}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}.card h2{margin:0 0 5px;font-size:23px;letter-spacing:-.4px}.muted{color:var(--muted);font-size:13px;margin:4px 0 17px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.model{border:1px solid var(--line);border-radius:12px;background:#fff;padding:14px;text-align:left;cursor:pointer;display:block;min-height:118px;color:var(--ink)}.model[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.model strong{font-size:16px;display:block}.model small{display:block;color:var(--muted);font-size:12px;line-height:1.5;margin-top:5px}.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{font-size:13px;color:#4d5562;display:block}input:not([type=checkbox]),select,textarea{width:100%;background:#fafbfc;color:var(--ink);border:1px solid #dfe3e9;border-radius:8px;padding:10px;font:inherit;outline-offset:2px;margin-top:4px}button{font:inherit;border:0;border-radius:9px;padding:10px 14px;cursor:pointer;background:#e9ecf2;color:var(--ink);font-weight:650}button.primary{background:var(--accent);color:#fff}.actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.metric{background:#f4f5f7;padding:14px;border-radius:12px;min-height:92px;overflow-wrap:anywhere}.metric span{display:block;font-size:12px;color:var(--muted)}.metric strong{font-size:clamp(20px,3vw,31px);letter-spacing:-1px;font-variant-numeric:tabular-nums}.note{border-left:3px solid var(--accent);padding-left:11px;margin:14px 0;color:#4d5562;font-size:13px}.progress{height:8px;border-radius:10px;background:#e6e9ef;overflow:hidden;margin:8px 0}.progress div{height:100%;background:var(--accent);width:0;transition:width .2s}.day{display:grid;grid-template-columns:30px 45px 90px 1fr;gap:8px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}.day .desc{font-size:12px;color:var(--muted)}.day input,.check input{width:18px;height:18px;accent-color:var(--accent);margin-top:4px}.check{display:flex;gap:10px;align-items:flex-start;padding:8px 0;font-size:14px}.badge{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}textarea{min-height:150px;resize:vertical}details{border-top:1px solid var(--line);padding:14px 0}summary{font-weight:700;cursor:pointer}.document{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.8 inherit;font-family:inherit;font-size:13px;line-height:1.8;max-height:68vh;overflow:auto;padding:12px;background:#f8f9fb;border-radius:8px}footer{font-size:13px;color:var(--muted);text-align:center;padding:12px}#error{color:#a12825;font-size:13px}button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}@media(max-width:760px){main{padding:16px 12px 30px}nav{padding:10px 14px}nav div{gap:10px}.hero{grid-template-columns:1fr;align-items:start}.hero a{justify-self:start}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}.card{padding:17px}.day{grid-template-columns:24px 36px 1fr}.day .phase{display:none}.metric strong{font-size:25px}}@media print{header,.actions,.hero a{display:none}.card,.hero{break-inside:avoid}body{background:white}.document{max-height:none;overflow:visible}.hero{color:#171b23;background:#fff}.hero p{color:#333}}
 
 /* Original, restrained brand contact strip. Secondary to the primary tool action. */
@@ -7,9 +7,397 @@
 @media(max-width:760px){#brand-contact{padding:22px 16px 30px}.brand-footer-links{gap:6px 14px}#brand-contact{scroll-margin-top:145px}}
 @media print{.brand-footer-links button,#wechat-status{display:none!important}.brand-footer-links a{color:#171b23}}
 
-</style></head><body><header><nav><a class="brand" href="#top">FreeLaunch<span style="color:var(--accent)">.</span></a><div><a href="#models">模型</a><a href="#calc">测算</a><a href="#calendar">日历</a><a href="#ai">AI</a><a href="#docs">手册</a><a href="#brand-contact">联系 Andy</a></div></nav></header><main id="top"><section class="hero"><div><div class="tag">OPEN SOURCE / V0.1</div><h1>FreeLaunch.</h1><h2>把发售变成可验证的商业系统。</h2><p>从需求验证到成交交付。八种发售模型、30 天执行计划、收入与产能测算、AI 发售官。完全离线使用，无需账号，无需 API Key。</p></div><a href="#calc">开始规划 →</a></section><section class="card" id="models"><h2>01 / 选择发售模型</h2><p class="muted">不是每个产品都值得大型发售。选择当前阶段最匹配的方式。</p><div class="grid" id="modelsList"></div></section><section class="card" id="calc"><h2>02 / 发售经济模型</h2><p class="muted">示例参数为假设。修改后实时计算；净收款不等于净利润。</p><div class="two"><div><div class="fields" id="inputs"></div><div class="actions"><button id="reset">恢复演示参数</button></div><p id="error" role="alert"></p></div><div><div class="metrics" id="metrics" aria-live="polite"></div><p class="note" id="calcNote"></p><p class="muted">计算方式：独立触达 × 意向率 × 合格率 × 付款率。订单向下取整，且受容量约束；全部订单预留变动成本，不包含税及其他固定开支。</p></div></div></section><section class="card" id="calendar"><h2>03 / 30 天发售日历</h2><p class="muted">勾选实际完成的任务。进度保存在当前浏览器；阶段门槛未达成时先调整，不必机械按天推进。</p><div><strong id="count">0 / 30</strong><div class="progress"><div id="bar"></div></div></div><label>筛选阶段<select id="filter"><option value="">全部阶段</option></select></label><div class="actions"><button id="exportCalendar" class="primary">导出 CSV</button><button id="clearProgress">清空进度</button></div><div id="days" style="margin-top:14px"></div></section><section class="card" id="ai"><h2>04 / AI 发售官</h2><p class="muted">生成可复制的执行指令，不自动发帖、发消息、操作付款。</p><div class="fields"><label>产品名称<input id="product" placeholder="例如：AI 醒觉社"></label><label>目标客户<input id="audience" placeholder="例如：希望用 AI 提效的创作者"></label><label>实际交付<input id="deliverable" placeholder="例如：工作流模板、每月答疑"></label><label>真实截止和退款说明<input id="terms" placeholder="未知可留空"></label></div><div class="actions"><button class="primary" id="generate">生成 AI 任务书</button><button id="exportPrompt">导出 Markdown</button></div><textarea id="prompt" aria-label="生成的 AI 任务书" readonly placeholder="点击生成，得到包含模型、任务、测算与风险的完整提示词。"></textarea></section><section class="card"><h2>05 / 发售前审查</h2><p class="muted">这不是形式化审批；有一项未解决，就不应扩大投放或开启不具备履约能力的收款。</p><div id="checks"></div></section><section id="docs" class="card"><h2>06 / 原创研究与实战手册</h2><p class="muted">完整离线可读，保留公开来源网址。原课程图片、正文、音频不在项目中。</p>__DOCS__</section></main><footer id="brand-contact" aria-label="作者与联系"><div class="brand-footer-main"><strong>AI 酋长 Andy · 星觉科技</strong><span>FreeLaunch v0.1 · 免费工具与知识手册 · MIT / CC BY 4.0</span></div><div class="brand-footer-links"><span>微信 <code id="wechat-id">AIPMAndy</code></span><button type="button" id="copy-wechat">复制微信号</button><a href="https://metaver.vip/">个人官网</a><a href="https://www.a6no1.cn/">公司官网</a><a href="https://metaver.vip/services">咨询与服务</a><a href="https://github.com/AIPMAndy">GitHub</a></div><p id="wechat-status" role="status" aria-live="polite"></p><small>工具无需注册或付费，可独立使用。</small></footer><script>__CORE__</script><script>
-'use strict';const PLAN=__PLAN__,MODELS=__MODELS__,CHECKS=__CHECKS__;const $=id=>document.getElementById(id);const store=(k,v)=>{try{localStorage.setItem('freelaunch.'+k,JSON.stringify(v))}catch{}};const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('freelaunch.'+k))??d}catch{return d}};let selected=load('model',1);if(!Number.isInteger(selected)||selected<0||selected>=MODELS.length)selected=1;let done=new Set(load('done',[])),checked=new Set(load('checks',[]));const specs=[['reach','独立触达人数',1000,1],['intent','自愿意向率 %',10,.1],['qualified','合格沟通率 %',60,.1],['pay','付款率 %',20,.1],['price','单价 ¥',400,.01],['refund','预计退款率 %',5,.1],['unitCost','每单变动成本 ¥',100,.01],['fixed','活动固定成本 ¥',500,.01],['capacity','最大可交付订单',30,1],['target','目标净收款 ¥',10000,.01]];const vals=()=>Object.fromEntries(specs.map(([k])=>[k,$(k).value]));const defaults=Object.fromEntries(specs.map(([k,l,v])=>[k,v]));const format=x=>x===null?'不可达':Number(x).toLocaleString('zh-CN',{maximumFractionDigits:2});const money=x=>'¥'+format(x);const saved=load('values',defaults);for(const [k,label,v,step] of specs){const l=document.createElement('label');l.textContent=label;const i=document.createElement('input');i.id=k;i.type='number';i.min='0';i.step=step;i.value=saved[k]??v;if(['intent','qualified','pay','refund'].includes(k))i.max=100;i.addEventListener('input',renderCalc);l.append(i);$('inputs').append(l)}
-function renderModels(){ $('modelsList').replaceChildren();MODELS.forEach((m,i)=>{let b=document.createElement('button');b.className='model';b.setAttribute('aria-pressed',i===selected);let s=document.createElement('strong');s.textContent=m[0];let t=document.createElement('small');t.textContent=m[1]+' · '+m[2];b.append(s,t);b.onclick=()=>{selected=i;store('model',i);renderModels()};$('modelsList').append(b)})}
-function renderCalc(){let x;try{x=FreeLaunch.calculate(vals());$('error').textContent='';store('values',vals())}catch(e){$('error').textContent=e.message;$('metrics').replaceChildren();$('calcNote').textContent='修正数据后重新计算';return}const items=[['计划订单',format(x.planned)],['预计流水',money(x.gross)],['预计净收款',money(x.net)],['预计贡献利润',money(x.contribution)],['目标所需订单',format(x.needed)],['目标所需触达',format(x.requiredReach)]];$('metrics').replaceChildren();for(const [label,v] of items){const d=document.createElement('div');d.className='metric';const s=document.createElement('span');s.textContent=label;const q=document.createElement('strong');q.textContent=v;d.append(s,q);$('metrics').append(d)}$('calcNote').textContent=x.needed===null||x.requiredReach===null?'当前单价、退款率或转化率使目标不可达。':x.capacityGap>0?`目标比交付容量多 ${x.capacityGap} 单。先验证产能，不应超额收款。`:`理论订单 ${format(x.expected)}，计划 ${x.planned} 单；所有结果仅为情景测算。`}
-$('reset').onclick=()=>{for(const [k,l,v] of specs)$(k).value=v;renderCalc()};for(const phase of [...new Set(PLAN.map(p=>p.phase))]){const o=document.createElement('option');o.value=phase;o.textContent=phase;$('filter').append(o)}function progress(){let n=PLAN.filter(p=>done.has(p.day)).length;$('count').textContent=n+' / 30 已完成';$('bar').style.width=(n/30*100)+'%';store('done',[...done])}function renderDays(){$('days').replaceChildren();for(const p of PLAN.filter(p=>!$('filter').value||p.phase===$('filter').value)){const row=document.createElement('div');row.className='day';const cb=document.createElement('input');cb.type='checkbox';cb.checked=done.has(p.day);cb.setAttribute('aria-label','第'+p.day+'天 '+p.task);cb.onchange=()=>{cb.checked?done.add(p.day):done.delete(p.day);progress()};let day=document.createElement('b');day.textContent='D'+p.day;let ph=document.createElement('span');ph.className='phase';ph.textContent=p.phase;let body=document.createElement('div');let title=document.createElement('b');title.textContent=p.task;let desc=document.createElement('div');desc.className='desc';desc.textContent=p.action+' ｜ '+p.owner+' ｜ 验收：'+p.proof;body.append(title,desc);row.append(cb,day,ph,body);$('days').append(row)}progress()}$('filter').onchange=renderDays;$('clearProgress').onclick=()=>{if(confirm('清空本地 30 天完成记录？')){done.clear();renderDays()}};function download(name,content,type){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([content],{type}));a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}$('exportCalendar').onclick=()=>download('freelaunch-calendar.csv','\ufeff'+FreeLaunch.csv([['天','阶段','任务','操作','负责人','验收','完成'],...PLAN.map(p=>[p.day,p.phase,p.task,p.action,p.owner,p.proof,done.has(p.day)?'是':'否'])]),'text/csv;charset=utf-8');function renderChecks(){$('checks').replaceChildren();CHECKS.forEach((t,i)=>{const l=document.createElement('label');l.className='check';const cb=document.createElement('input');cb.type='checkbox';cb.checked=checked.has(i);cb.onchange=()=>{cb.checked?checked.add(i):checked.delete(i);store('checks',[...checked])};l.append(cb,document.createTextNode(t));$('checks').append(l)})}function generate(){let x;try{x=FreeLaunch.calculate(vals())}catch(e){$('prompt').value='请先修正测算参数：'+e.message;return false}let fields=['product','audience','deliverable','terms'].map(k=>$(k).value.trim()||'待确认');$('prompt').value=`# FreeLaunch 发售任务书\n产品：${fields[0]}\n客群：${fields[1]}\n交付：${fields[2]}\n真实截止与退款：${fields[3]}\n模型：${MODELS[selected][0]}\n参数（假设）：${JSON.stringify(vals())}\n计划订单：${x.planned}；预计净收款：${format(x.net)}；贡献：${format(x.contribution)}；容量缺口：${format(x.capacityGap)}。\n\n你是发售项目经理。先验证需求、真实付费、成本和交付能力。将以下计划转成有责任人和验收标准的行动表，逐阶段检查是否应停止。所有缺失事实标为待确认，不虚构证据、订单、业绩、价格、期限。禁止群发骚扰或强制转发，不自动发布、收款。给出原创渠道草稿、退款条款待核验项、风险和复盘指标，由人审批。\n\n${PLAN.map(p=>`D${p.day} ${p.phase}｜${p.task}：${p.action}（${p.owner}；验收：${p.proof}）`).join('\n')}`;return true}$('generate').onclick=generate;$('exportPrompt').onclick=()=>{if(generate())download('freelaunch-ai-brief.md',$('prompt').value,'text/markdown;charset=utf-8')};renderModels();renderCalc();renderDays();renderChecks();
+</style><title>FreeLaunch · 发售测算与 30 天计划</title>
+<meta name="description" content="调整触达人数、转化率和单价，测算订单与交付上限。选择发售方式，导出日历和 AI 任务书，可离线使用。">
+<meta name="theme-color" content="#30223f">
+<link rel="canonical" href="https://aipmandy.github.io/FreeLaunch/">
+<link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeLaunch/?lang=zh">
+<link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeLaunch/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeLaunch/">
+<meta property="og:title" content="FreeLaunch · 发售测算与 30 天计划">
+<meta property="og:description" content="调整触达人数、转化率和单价，测算订单与交付上限。选择发售方式，导出日历和 AI 任务书，可离线使用。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aipmandy.github.io/FreeLaunch/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://aipmandy.github.io/FreeLaunch/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FreeLaunch · 发售测算与 30 天计划 / FreeLaunch · Launch calculator and 30-day plan">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FreeLaunch · 发售测算与 30 天计划">
+<meta name="twitter:description" content="调整触达人数、转化率和单价，测算订单与交付上限。选择发售方式，导出日历和 AI 任务书，可离线使用。">
+<meta name="twitter:image" content="https://aipmandy.github.io/FreeLaunch/share.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "FreeLaunch", "url": "https://aipmandy.github.io/FreeLaunch/", "inLanguage": ["zh-CN", "en"], "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "description": "调整触达人数、转化率和单价，测算订单与交付上限。选择发售方式，导出日历和 AI 任务书，可离线使用。", "author": {"@type": "Person", "name": "Andy", "url": "https://metaver.vip/"}}</script>
+<style>
+.jump-main{position:fixed;z-index:99999;top:5px;left:8px;transform:translateY(-200%);background:#fff;color:#123;padding:12px}
+.jump-main:focus{transform:none}
+button.language{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:40px;padding:5px 10px;line-height:1;font:600 14px/1 "Avenir Next","PingFang SC",sans-serif;letter-spacing:0;background:transparent;color:inherit;border:1px solid currentColor;border-radius:9px;cursor:pointer;flex-shrink:0}
+:focus-visible{outline:3px solid #1481ed;outline-offset:4px}
+.copy-link-field{display:block;width:min(100%,360px);min-height:42px;color:#151924;background:white;font-size:14px}
+#wechat-id,.wechat-id{user-select:all;-webkit-user-select:all}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.language,.jump-main,.copy-link-field,[data-copy-link]{display:none!important}}
+
+:root{--ink:#251d31;--accent:#843449;--muted:#615c66;--line:#ded9dc;--bg:#fbf9f6}
+body{font-family:"Avenir Next","PingFang SC",sans-serif}
+header{background:var(--bg)}
+nav{min-height:72px}
+nav .brand{font-size:24px;letter-spacing:-1.1px;margin-right:auto}
+nav div{font-size:14px;gap:24px}
+.desk{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:8%;background:#30223f;color:#fff9f1;padding:clamp(30px,4vw,62px);border-radius:22px;overflow:hidden;position:relative;isolation:isolate}
+.desk:after{content:"";position:absolute;inset:0 0 0 54%;background:repeating-linear-gradient(117deg,transparent 0 19px,#fda98730 19px 20px);z-index:-1}
+.estimator,.ticket{min-width:0}
+.overline,.ticket-top span{font:600 12px/1.4 Menlo,monospace;letter-spacing:.1em}
+.overline{color:#ffc595}.overline span{padding:5px 8px;border:1px solid;border-radius:4px;margin-right:6px}
+h1{font-size:clamp(36px,3.65vw,56px);letter-spacing:-.05em;line-height:1.12;margin:22px 0 12px;text-wrap:balance}
+.estimator p{margin:0 0 25px;color:#e3dbe8;max-width:430px}
+.slider,.ticket-top,.total,.steps{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px}
+.slider{color:white;margin-top:10px;font-size:15px}
+.slider output{font:600 20px Menlo,monospace;color:#ffd6ad}
+.slider input[type=range]{padding:0;appearance:none;background:linear-gradient(90deg,#ffab7d var(--percent),#776686 var(--percent)) left center/100% 6px no-repeat;border:0;height:36px;margin:0;cursor:ew-resize;accent-color:#ffab7d}
+.slider input::-webkit-slider-thumb{appearance:none;width:20px;height:20px;background:#fff;border-radius:50%;box-shadow:0 2px 5px #0003}
+.steps{justify-content:start;gap:18px;margin-top:18px}
+.steps a{font-weight:650;font-size:14px;color:white;padding:10px 0}
+.steps a:first-child{color:#30223f;background:#ffb78e;border-radius:8px;padding:12px 18px}
+.ticket{padding:24px 28px 30px;background:#ffecd8;color:#33233f;position:relative;border-radius:6px;box-shadow:0 10px 28px #0002;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.ticket:after{content:"";position:absolute;inset:calc(100% - 6px) 0 -7px;background:radial-gradient(circle at 50% 0,#ffecd8 6px,transparent 6.5px) left/14px 14px}
+.ticket-top{padding-bottom:16px;border-bottom:1px solid #39203e40}
+.ticket-top b{font-size:20px;letter-spacing:-1px}.ticket-top span{font-size:10px}
+.ticket-body{padding:20px 0}.ticket-body strong{display:block;font:700 clamp(68px,7.2vw,100px)/1.15 "Avenir Next",sans-serif;letter-spacing:-.06em}
+#strips{height:34px;margin:10px 0;background:linear-gradient(to right,#b5342c var(--usage),#d8c4ba var(--usage));mask:repeating-linear-gradient(to right,black 0 5px,transparent 5px 8px)}
+#capacityNote{font-size:13px}
+.tear{border-top:2px dashed #47324945;position:relative;margin:0 -28px 18px}
+.tear:before,.tear:after{position:absolute;content:"";width:20px;height:20px;border-radius:100%;background:#30223f;top:-11px;left:-10px}
+.tear:after{left:auto;right:-10px}
+.total b{font-size:21px}
+.card{padding:36px 0;margin:0;border-radius:0;background:transparent;border:0;border-bottom:1px solid var(--line);position:relative}
+.card h2{font-size:28px;line-height:1.3}
+#share-model{position:absolute;right:0;top:40px;background:transparent;color:var(--accent);text-decoration:underline}
+#modelsList{margin-top:18px}
+.model{min-height:126px;position:relative}
+.model[aria-pressed=true]{background:#fff2e9}
+.model[aria-pressed=true]:before{content:"✓";color:var(--accent);position:absolute;right:12px;top:10px}
+.metric{background:#f0e9eb}
+.fields input:not([type=checkbox]),select,textarea{background:white;font-size:16px}
+#days .day{min-height:66px;cursor:pointer;margin:0;line-height:1.5;color:var(--ink);font-weight:400;font-size:15px}
+#days .day .desc{display:block;margin-top:5px;line-height:1.6}
+#days .day input{width:20px;height:20px;margin:2px 0 0}
+#days .day input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+#days .day:has(input:checked){background:linear-gradient(90deg,transparent,#f7ebe7 12%,transparent 95%)}
+#days .day:has(input:checked) b{color:var(--accent)}
+#modelsList .model small{font-weight:450;line-height:1.55}
+#share-model{min-height:40px}
+#inputs input[aria-invalid=true]{border:2px solid #a12825;background:#fff7f3}
+#inputs #error:not(:empty){display:block;font-weight:600;font-size:14px;line-height:1.5;margin-top:4px}
+#inputs #error:empty{display:none}
+@media(max-width:760px){
+ header nav div a{display:inline-flex;align-items:center;justify-content:center;min-height:38px}
+ #days .day .desc{font-size:14px}
+ #days .day{padding:14px 3px;gap:8px;grid-template-columns:23px 34px minmax(0,1fr)}
+ #days .day .phase{display:none}
+ #days .day .owner{display:block;margin-top:4px}
+}.day .desc,.muted,.model small{font-size:14px}
+:focus-visible{outline-color:#147bee}.desk :focus-visible{outline:3px solid white}
+@media(max-width:870px){nav div{gap:12px}#share-model{position:static;padding:4px 0}#modelsList{margin-top:10px}.desk{gap:5%;padding:26px}}
+@media(max-width:760px){nav{padding:10px 16px;gap:5px}nav div{order:3;width:100%;justify-content:space-between;gap:6px;font-size:13px}nav a{padding:5px 0}nav .brand{padding:0;font-size:22px}main{padding:14px}.desk{grid-template-columns:minmax(0,1fr);gap:20px;padding:24px 20px;border-radius:16px}.desk:after{inset:55% 0 0}.desk h1{margin:16px 0 10px;font-size:clamp(29px,8.2vw,43px)}.estimator p{font-size:14px;margin:0 0 12px}.steps{gap:10px;margin:10px 0 0}.steps a{font-size:13px}.steps a:first-child{padding:10px}.ticket{padding:14px 18px 18px}.ticket-top{padding-bottom:8px}.ticket-top b{font-size:17px}.ticket-top span{font-size:9px}.ticket-body{padding:10px 0}.ticket-body strong{font-size:60px}#strips{height:20px;margin:4px 0}.tear{margin:0 -18px 10px}.total b{font-size:18px}.card{padding:24px 0}.card h2{font-size:24px}.model{min-height:0;padding:12px}.model[aria-pressed=true]:before{position:static;float:right}.fields,.metrics,.grid{gap:8px}.day .desc,.muted,.model small{font-size:13px}.metric{padding:12px}.day{grid-template-columns:23px 32px minmax(0,1fr)}section{scroll-margin-top:140px}.slider{margin:6px 0}}
+@media(max-width:366px){.steps{gap:4px}.steps a:first-child{padding:9px 6px}.grid{grid-template-columns:1fr}.metric strong{font-size:21px}}
+@media print{.desk{background:#fff;color:black}.estimator p,.slider,.slider output,.overline{color:black}.steps,.slider input,#share-model{display:none}}
+@media(max-width:395px){html:lang(en) nav div{display:grid;grid-template-columns:repeat(3,1fr);gap:0 8px}html:lang(en) nav div a{text-align:center}html:lang(en) .steps{gap:8px;justify-content:space-between}html:lang(en) .steps a{font-size:12px}}
+
+</style>
+<script>
+// Keep translated labels separate from application data and stored values.
+window.siteUI = (() => {
+  const [site,titles,descriptions,live] = ["FreeLaunch", ["FreeLaunch · 发售测算与 30 天计划", "FreeLaunch · Launch calculator and 30-day plan"], ["调整触达人数、转化率和单价，测算订单与交付上限。选择发售方式，导出日历和 AI 任务书，可离线使用。", "Estimate orders and capacity, select a launch model and export a 30-day calendar and AI brief. Works offline."], true];
+  const labels = {
+  "跳到主要内容": "Skip to content",
+  "主导航": "Main navigation",
+  "复制微信号": "Copy WeChat ID",
+  "个人官网": "Andy’s website",
+  "公司官网": "Company website",
+  "个人官网 ↗": "Andy’s website ↗",
+  "公司官网 ↗": "Company website ↗",
+  "咨询与服务": "Services",
+  "咨询与服务 ↗": "Services ↗",
+  "微信": "WeChat",
+  "联系 Andy": "Contact Andy",
+  "作者与联系": "About and contact",
+  "已复制微信号 AIPMAndy": "WeChat ID copied · AIPMAndy",
+  "已复制微信号 AIPMAndy。": "WeChat ID copied · AIPMAndy",
+  "无法自动复制，请手动选中微信号 AIPMAndy。": "Select and copy the ID manually · AIPMAndy",
+  "请手动选中并复制微信号 AIPMAndy": "Select and copy the ID manually · AIPMAndy",
+  "分享链接": "Copy link",
+  "已复制链接": "Link copied",
+  "模型": "Models",
+  "测算": "Forecast",
+  "日历": "Calendar",
+  "手册": "Docs",
+  "发售模拟器": "Launch simulator",
+  "这次能接多少单？": "How many orders can you take?",
+  "拖动滑块试算一轮发售。数字为情景假设，改动仅保存在当前浏览器。": "Move the sliders to test a launch scenario. Your estimates stay in this browser.",
+  "独立触达人数": "Unique reach",
+  "单价 ¥": "Price ¥",
+  "调整全部参数 ↓": "All assumptions ↓",
+  "打开执行日历 ↗": "Open calendar ↗",
+  "计划订单": "Planned orders",
+  "预计净收款": "Net receipts",
+  "预计贡献利润": "Contribution",
+  "选择发售模型": "Choose a launch model",
+  "选一个最适合产品阶段的方式。它会写进你的 AI 任务书。": "Pick the best fit for your stage. Your selection goes into the AI brief.",
+  "复制模型链接": "Copy model link",
+  "02 / 发售经济模型": "02 / Launch economics",
+  "示例参数为假设。修改后实时计算；净收款不等于净利润。": "Edit the assumptions for a live estimate. Net receipts exclude refunds but still include costs.",
+  "自愿意向率 %": "Opt-in rate %",
+  "合格沟通率 %": "Qualified leads %",
+  "付款率 %": "Purchase rate %",
+  "预计退款率 %": "Expected refunds %",
+  "每单变动成本 ¥": "Cost per order ¥",
+  "活动固定成本 ¥": "Fixed costs ¥",
+  "最大可交付订单": "Order capacity",
+  "目标净收款 ¥": "Target receipts ¥",
+  "恢复演示参数": "Reset example",
+  "预计流水": "Gross sales",
+  "目标所需订单": "Orders required",
+  "目标所需触达": "Reach required",
+  "计算方式：独立触达 × 意向率 × 合格率 × 付款率。订单向下取整，且受容量约束；全部订单预留变动成本，不包含税及其他固定开支。": "Reach × opt-in × qualification × purchase rate. Orders round down and are capped by capacity. Variable costs apply to every order. Taxes and other overhead are excluded.",
+  "请输入有效的非负数字": "Enter valid non-negative numbers.",
+  "比例必须在 0–100 之间": "Use a percentage between 0 and 100.",
+  "人数必须为整数": "Reach and capacity must be whole numbers.",
+  "修正数据后重新计算": "Correct the inputs to recalculate.",
+  "当前单价、退款率或转化率使目标不可达。": "The current price, refund rate or conversion rate makes this target unreachable.",
+  "03 / 30 天发售日历": "03 / 30-day calendar",
+  "勾选实际完成的任务。进度保存在当前浏览器；阶段门槛未达成时先调整，不必机械按天推进。": "Check off completed tasks. This browser remembers your progress. Pause if a milestone is still unresolved.",
+  "筛选阶段": "Phase",
+  "全部阶段": "All phases",
+  "导出 CSV": "Export CSV",
+  "清空进度": "Clear progress",
+  "04 / AI 发售官": "04 / AI launch brief",
+  "生成可复制的执行指令，不自动发帖、发消息、操作付款。": "Generate a prompt for your AI assistant. No messages, posts or payments are sent.",
+  "产品名称": "Product",
+  "目标客户": "Audience",
+  "实际交付": "Deliverables",
+  "真实截止和退款说明": "Deadline and refunds",
+  "例如：AI 醒觉社": "Example · AI study club",
+  "例如：希望用 AI 提效的创作者": "Creators trying AI tools",
+  "例如：工作流模板、每月答疑": "Templates and monthly Q&A",
+  "未知可留空": "Leave blank if unknown",
+  "生成 AI 任务书": "Create brief",
+  "导出 Markdown": "Export Markdown",
+  "05 / 发售前审查": "05 / Pre-launch review",
+  "这不是形式化审批；有一项未解决，就不应扩大投放或开启不具备履约能力的收款。": "Resolve outstanding issues before scaling promotion or taking orders beyond capacity.",
+  "06 / 原创研究与实战手册": "06 / Research and guides",
+  "中文原文可离线阅读，保留公开来源网址。": "Offline originals in Chinese, with links to the public sources.",
+  "研究报告": "Research",
+  "操作手册": "Playbook",
+  "审核清单": "Review checklist",
+  "醒觉社示例": "Study club example",
+  "Andy · 星觉科技": "Andy · Xingjue Technology",
+  "FreeLaunch v0.1 · 免费工具与知识手册 · MIT / CC BY 4.0": "FreeLaunch v0.1 · Free tools and guides · MIT / CC BY 4.0",
+  "工具无需注册或付费，可独立使用。": "Free to use offline. No sign-up required.",
+  "发现": "Discovery",
+  "验证": "Validation",
+  "预热": "Warm-up",
+  "体验": "Trial",
+  "成交": "Sales",
+  "履约": "Delivery",
+  "复盘": "Review"
+};
+  const key = site + '.language';
+  const choice = new URLSearchParams(location.search).get('lang');
+  let saved;
+  try { saved = localStorage.getItem(key); } catch {}
+  const valid = x => x === 'zh' || x === 'en';
+  let english = valid(choice) ? choice === 'en' : valid(saved) ? saved === 'en' : !/^zh/i.test(navigator.language);
+  const pick = (zh,en) => english ? en : zh;
+  const originals = new WeakMap();
+  const has = str => Object.hasOwn(labels,str);
+  function translate(node,attr) {
+    const text = attr ? node.getAttribute(attr) : node.data;
+    if (!text) return;
+    const prior = originals.get(node)?.[attr];
+    const source = prior && prior.translated === text ? prior.source : text;
+    const trim = source.trim();
+    if (!has(trim)) return;
+    const translated = source.replace(trim,()=>labels[trim]);
+    const next = pick(source,translated);
+    if (text === next) return;
+    if (!originals.has(node)) originals.set(node,{});
+    originals.get(node)[attr] = {source,translated};
+    if (attr) node.setAttribute(attr,next);
+    else {
+      const el = node.parentElement;
+      if (el?.tagName === 'OPTION' && !el.hasAttribute('value')) el.value = source;
+      node.data = next;
+    }
+  }
+  function localize(root) {
+    if (!root || (root.parentElement?.closest('pre,script,style,textarea,[translate="no"]'))) return;
+    if (root.nodeType === 3) { translate(root,''); return; }
+    if (root.nodeType !== 1) return;
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{
+      acceptNode(n){ return n.nodeType===1 && n.matches('pre,script,style,textarea,[translate="no"]') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; }
+    });
+    let n=root;
+    do {
+      if (n.nodeType===3) translate(n,'');
+      else if(n.hasAttributes()) for(const a of ['aria-label','placeholder','title']) if(n.hasAttribute(a)) translate(n,a);
+    } while ((n=walker.nextNode()));
+  }
+  function metadata(){
+    document.documentElement.lang = pick('zh-CN','en');
+    document.title = pick(...titles);
+    for (const el of document.querySelectorAll('meta[name=description],meta[property="og:description"],meta[name="twitter:description"]')) el.content=pick(...descriptions);
+    for (const el of document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]')) el.content=document.title;
+    document.querySelector('meta[property="og:locale"]').content=pick('zh_CN','en_US');
+    document.querySelector('meta[property="og:locale:alternate"]').content=pick('en_US','zh_CN');
+  }
+  function apply(){
+    for (const b of document.querySelectorAll('[data-language]')) {
+      b.textContent=pick('EN','中文');
+      b.lang=pick('en','zh-CN');
+      b.setAttribute('aria-label',pick('EN · Switch to English','中文 · 切换为中文'));
+    }
+    localize(document.body);
+  }
+  async function copyLink(button,link){
+    let s=button.nextElementSibling;
+    if (!s?.matches('.share-feedback')) {
+      s=document.createElement('span'); s.className='share-feedback'; s.role='status'; button.after(s);
+    }
+    s.replaceChildren();
+    try {
+      await navigator.clipboard.writeText(String(link));
+      s.textContent=pick('已复制链接','Link copied');
+      setTimeout(()=>{if(!s.children.length)s.replaceChildren()},2500);
+    } catch {
+      const f=document.createElement('input'); f.value=link; f.readOnly=true;
+      f.className='copy-link-field'; f.setAttribute('aria-label',pick('手动复制链接','Copy link manually'));
+      s.append(f); f.focus(); f.select();
+    }
+  }
+  metadata();
+  document.addEventListener('click',e=>{
+    if(!e.target.closest('[data-language]'))return;
+    english=!english;
+    const lang=pick('zh','en');
+    try {localStorage.setItem(key,lang)} catch {}
+    if (valid(choice)) {
+      const u=new URL(location.href); u.searchParams.set('lang',lang);
+      try {history.replaceState(history.state,'',u)} catch {}
+    }
+    metadata(); apply();
+    window.dispatchEvent(new Event('site-language'));
+  });
+  document.addEventListener('DOMContentLoaded',()=>{
+    apply();
+    if (live) new MutationObserver(records=>{
+      if(!english)return;
+      for (const r of records) {
+        if (r.type==='characterData') localize(r.target);
+        else for(const n of r.addedNodes) localize(n);
+      }
+    }).observe(document.body,{childList:true,subtree:true,characterData:true});
+  });
+  return {pick,localize,apply,copyLink,get english(){return english}};
+})();
+
+</script>
+</head><body>
+<a class="jump-main" href="#top">跳到主要内容</a>
+<header><nav><a class="brand" href="#top">FreeLaunch<span style="color:var(--accent)">.</span></a><div><a href="#models">模型</a><a href="#calc">测算</a><a href="#calendar">日历</a><a href="#ai">AI</a><a href="#docs">手册</a><a href="#brand-contact">联系 Andy</a></div><button type="button" class="language" data-language aria-label="EN · Switch to English" lang="en">EN</button></nav></header><main id="top"><section class="desk" aria-labelledby="estimate">
+<div class="estimator"><div class="overline"><span>01</span> 发售模拟器</div>
+<h1 id="estimate">这次能接多少单？</h1>
+<p>拖动滑块试算一轮发售。数字为情景假设，改动仅保存在当前浏览器。</p>
+<label class="slider" for="quickReach"><span>独立触达人数</span><output for="quickReach" id="reachRead"></output>
+<input id="quickReach" type="range" min="0" step="1" max="5000"></label>
+<label class="slider" for="quickPrice"><span>单价 ¥</span><output for="quickPrice" id="priceRead"></output>
+<input id="quickPrice" type="range" min="0" step=".01" max="2000"></label>
+<div class="steps"><a href="#calc">调整全部参数 ↓</a><a href="#calendar">打开执行日历 ↗</a></div></div>
+<article class="ticket" aria-live="polite"><div class="ticket-top"><b>FreeLaunch</b> <span>SIMULATION　/　CNY</span></div>
+<div class="ticket-body"><span>计划订单</span><strong id="forecast">—</strong><div id="strips" aria-hidden="true"></div><output id="capacityNote"></output></div>
+<div class="tear"></div><div class="total"><span>预计净收款</span><b id="ticketNet">—</b></div><div class="total"><span>预计贡献利润</span><b id="ticketProfit">—</b></div></article></section>
+<section class="card" id="models"><h2>选择发售模型</h2><p class="muted">选一个最适合产品阶段的方式。它会写进你的 AI 任务书。</p><button id="share-model" data-copy-link>复制模型链接</button><div class="grid" id="modelsList"></div></section><section class="card" id="calc"><h2>02 / 发售经济模型</h2><p class="muted">示例参数为假设。修改后实时计算；净收款不等于净利润。</p><div class="two"><div><div class="fields" id="inputs"></div><div class="actions"><button id="reset">恢复演示参数</button></div><span id="error" role="alert"></span></div><div><div class="metrics" id="metrics" aria-live="polite"></div><p class="note" id="calcNote"></p><p class="muted">计算方式：独立触达 × 意向率 × 合格率 × 付款率。订单向下取整，且受容量约束；全部订单预留变动成本，不包含税及其他固定开支。</p></div></div></section><section class="card" id="calendar"><h2>03 / 30 天发售日历</h2><p class="muted">勾选实际完成的任务。进度保存在当前浏览器；阶段门槛未达成时先调整，不必机械按天推进。</p><div><strong id="count" role="status">0 / 30</strong><div class="progress"><div id="bar"></div></div></div><label>筛选阶段<select id="filter"><option value="">全部阶段</option></select></label><div class="actions"><button id="exportCalendar" class="primary">导出 CSV</button><button id="clearProgress">清空进度</button></div><div id="days" style="margin-top:14px"></div></section><section class="card" id="ai"><h2>04 / AI 发售官</h2><p class="muted">生成可复制的执行指令，不自动发帖、发消息、操作付款。</p><div class="fields"><label>产品名称<input id="product" placeholder="例如：AI 醒觉社"></label><label>目标客户<input id="audience" placeholder="例如：希望用 AI 提效的创作者"></label><label>实际交付<input id="deliverable" placeholder="例如：工作流模板、每月答疑"></label><label>真实截止和退款说明<input id="terms" placeholder="未知可留空"></label></div><div class="actions"><button class="primary" id="generate">生成 AI 任务书</button><button id="exportPrompt">导出 Markdown</button></div><textarea id="prompt" aria-label="生成的 AI 任务书" readonly placeholder="点击生成，得到包含模型、任务、测算与风险的完整提示词。"></textarea></section><section class="card"><h2>05 / 发售前审查</h2><p class="muted">这不是形式化审批；有一项未解决，就不应扩大投放或开启不具备履约能力的收款。</p><div id="checks"></div></section><section id="docs" class="card"><h2>06 / 原创研究与实战手册</h2><p class="muted">中文原文可离线阅读，保留公开来源网址。</p>__DOCS__</section></main><footer id="brand-contact" aria-label="作者与联系"><div class="brand-footer-main"><strong>Andy · 星觉科技</strong><span>FreeLaunch v0.1 · 免费工具与知识手册 · MIT / CC BY 4.0</span></div><div class="brand-footer-links"><span>微信 <code id="wechat-id">AIPMAndy</code></span><button type="button" id="copy-wechat">复制微信号</button><a href="https://x.com/AIPMAndy">X @AIPMAndy</a><a href="https://metaver.vip/">个人官网</a><a href="https://www.a6no1.cn/">公司官网</a><a href="https://metaver.vip/services">咨询与服务</a><a href="https://github.com/AIPMAndy/FreeLaunch">GitHub</a><a href="https://github.com/AIPMAndy">Andy ↗</a></div><p id="wechat-status" role="status" aria-live="polite"></p><small>工具无需注册或付费，可独立使用。</small></footer><script>__CORE__</script><script>
+'use strict';const PLAN=__PLAN__,MODELS=__MODELS__,CHECKS=__CHECKS__;const $=id=>document.getElementById(id);const store=(k,v)=>{try{localStorage.setItem('freelaunch.'+k,JSON.stringify(v))}catch{}};const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('freelaunch.'+k))??d}catch{return d}};const {pick:T}=siteUI;
+function labelBrief(){
+ $('prompt').placeholder=T('点击生成，得到包含模型、任务、测算与风险的完整提示词。','Generate the prompt with your model, tasks, forecast and risk checks.');
+ $('prompt').setAttribute('aria-label',T('生成的 AI 任务书','Generated launch brief'));
+}
+addEventListener('site-language',labelBrief);labelBrief();
+const requested=Number(new URL(location.href).searchParams.get('model'));
+let selected=Number.isInteger(requested)&&requested>0&&requested<=8?requested-1:load('model',1);if(!Number.isInteger(selected)||selected<0||selected>=MODELS.length)selected=1;let done=new Set(load('done',[])),checked=new Set(load('checks',[]));const englishTasks=[["Define the audience", "Name the user, problem and exclusions.", "Product", "One-page brief"], ["Invite interviewees", "Explain the purpose and get consent.", "Research", "Consent log"], ["Run interviews", "Ask about current solutions, time and purchases.", "Research", "Anonymous notes"], ["Review demand", "Group recurring requests and objections.", "Product", "Go or stop"], ["Define a pilot", "Set deliverables, timeline and acceptance criteria.", "Product", "Pilot scope"], ["Check costs", "Estimate labor, unit costs and limits.", "Operations", "Capacity sheet"], ["Quote the pilot", "Show pricing and refund terms to interested users.", "Sales", "Purchase signals"], ["Review the pilot", "Use orders and objections to decide.", "Lead", "Pilot outcome"], ["Explain the problem", "Offer a free approach in original content.", "Content", "Draft and sources"], ["Show the process", "Demonstrate inputs, outputs and failure cases.", "Content", "Repeatable demo"], ["Invite participants", "Share the topic, time and free scope.", "Operations", "Opt-in page"], ["Check permissions", "Review evidence, consent and message frequency.", "Reviewer", "Review log"], ["Start the trial", "Explain the schedule, materials and opt-out.", "Operations", "Welcome pack"], ["Demonstrate a task", "Show one achievable result.", "Delivery", "Exercise and result"], ["Answer questions", "Capture real questions and revise the FAQ.", "Delivery", "Q&A log"], ["Run a solo trial", "Let participants complete the exercise themselves.", "Delivery", "Feedback"], ["Check fit", "Answer incoming questions and document fit.", "Sales", "Qualified leads"], ["Review readiness", "Confirm charges, capacity, terms and delivery.", "Lead", "Go or stop"], ["Publish an offer", "Show full price, scope and actual deadlines.", "Sales", "Offer page"], ["Take questions", "Explain fit, terms and refunds.", "Sales", "FAQ and notes"], ["Reconcile orders", "Close on time and respect capacity.", "Operations", "Payment records"], ["Assign deliveries", "Set an owner, date and criteria per order.", "Delivery", "Order list"], ["Deliver a first result", "Provide the first usable deliverable.", "Delivery", "Acceptance evidence"], ["Follow up", "Check that customers can use the result.", "Delivery", "Issues and improvements"], ["Handle exceptions", "Resolve failures and refund requests.", "Support", "Resolution log"], ["Deliver a milestone", "Complete the next promised milestone.", "Delivery", "Acceptance record"], ["Explain support", "Publish support dates and channels.", "Support", "Support plan"], ["Check obligations", "List unfinished work and due dates.", "Lead", "Remaining work"], ["Reconcile finances", "Review sales, refunds, costs, attribution and hours.", "Analytics", "Net receipts and contribution"], ["Decide what follows", "Review outcomes and pick one variable to test.", "Lead", "Continue, adjust or stop"]];
+const englishModels=[["Seed pilot", "Unvalidated product", "10 interviews \u2192 paid pilot \u2192 acceptance"], ["Learning cohort", "Books, communities or courses", "Free material \u2192 opt-in study \u2192 optional upgrade"], ["Product demo", "Software or AI", "Live demo \u2192 trial \u2192 transparent price"], ["Live session", "Creators or physical goods", "Sign-up \u2192 demo and Q&A \u2192 optional purchase"], ["Re-engagement", "Existing customers", "Agreed follow-up \u2192 new value \u2192 renewal"], ["Referral", "Satisfied customers", "Disclose commission \u2192 sale \u2192 settlement"], ["Pre-order", "New goods or books", "Specifications \u2192 delivery plan \u2192 limited batch"], ["Business pilot", "Enterprise services", "Diagnosis \u2192 paid pilot \u2192 review \u2192 scale"]];
+const englishChecks=["Verify evidence, permissions and sector rules.", "Disclose price, scope, refunds and support period.", "Use actual capacity, dates and orders.", "Respect opt-ins and requests to leave.", "Check payment and delivery capacity.", "Explain pre-order status, delivery and refunds.", "Review AI drafts. No automatic outreach or payments.", "Assign an owner, acceptance criteria and support path."];
+const phaseNames={"\u53d1\u73b0":"Discovery","\u9a8c\u8bc1":"Validation","\u9884\u70ed":"Warm-up","\u4f53\u9a8c":"Trial","\u6210\u4ea4":"Sales","\u5c65\u7ea6":"Delivery","\u590d\u76d8":"Review"};
+function tasks(){
+ return T(PLAN,PLAN.map(({day,phase},i)=>{
+  const [task,action,owner,proof]=englishTasks[i];
+  return {day,phase,task,action,owner,proof};
+ }));
+}
+const phaseName=p=>T(p,phaseNames[p]);
+const specs=[['reach','独立触达人数',1000,1],['intent','自愿意向率 %',10,.1],['qualified','合格沟通率 %',60,.1],['pay','付款率 %',20,.1],['price','单价 ¥',400,.01],['refund','预计退款率 %',5,.1],['unitCost','每单变动成本 ¥',100,.01],['fixed','活动固定成本 ¥',500,.01],['capacity','最大可交付订单',30,1],['target','目标净收款 ¥',10000,.01]];const vals=()=>Object.fromEntries(specs.map(([k])=>[k,$(k).value]));const defaults=Object.fromEntries(specs.map(([k,l,v])=>[k,v]));const format=x=>x===null?T('不可达','Unreachable'):Number(x).toLocaleString('zh-CN',{maximumFractionDigits:2});const money=x=>'¥'+format(x);const saved=load('values',defaults);for(const [k,label,v,step] of specs){const l=document.createElement('label');l.textContent=label;const i=document.createElement('input');i.id=k;i.type='number';i.min='0';i.step=step;i.value=saved[k]??v;if(['intent','qualified','pay','refund'].includes(k))i.max=100;i.addEventListener('input',renderCalc);l.append(i);$('inputs').append(l)}
+$('share-model').onclick=e=>{
+ const link=new URL(location.href);
+ if(link.protocol==='file:') link.href='https://aipmandy.github.io/FreeLaunch/';
+ link.search='?model='+(selected+1); link.hash='models';
+ siteUI.copyLink(e.currentTarget,link);
+};
+for(const [control,field] of [['quickReach','reach'],['quickPrice','price']]){
+ $(control).oninput=()=>{ $(field).value=$(control).value; renderCalc() };
+}
+function updateTicket(x){
+ for(const [control,field,max] of [['quickReach','reach',5000],['quickPrice','price',2000]]){
+  const el=$(control),v=Number($(field).value);
+  el.max=Math.max(max,v);el.value=v;
+  el.style.setProperty('--percent',(100*el.value/el.max)+'%');
+  $(field+'Read').textContent=$(field).value===''?'—':format(v);
+ }
+ const limit=Number($('capacity').value);
+ $('forecast').textContent=x?format(x.planned):'—';
+ $('ticketNet').textContent=x?money(x.net):'—';
+ $('ticketProfit').textContent=x?money(x.contribution):'—';
+ $('strips').style.setProperty('--usage',((x&&limit)?100*x.planned/limit:0)+'%');
+ $('capacityNote').textContent=x?T(`交付上限 ${format(limit)} 单 · 剩余 ${format(limit-x.planned)} 单`,`Capacity ${format(limit)} · ${format(limit-x.planned)} slots left`):T('请检查测算参数','Check the inputs below');
+}
+function renderModels(){ $('modelsList').replaceChildren();T(MODELS,englishModels).forEach((m,i)=>{let b=document.createElement('button');b.className='model';b.setAttribute('aria-pressed',i===selected);let s=document.createElement('strong');s.textContent=m[0];let t=document.createElement('small');t.textContent=m[1]+' · '+m[2];b.append(s,t);b.onclick=()=>{selected=i;store('model',i);renderModels();$('modelsList').children[i].focus({preventScroll:true})};$('modelsList').append(b)})}
+function markInvalidInputs(){
+ let first,priority=3;
+ for(const [key] of specs){
+  const field=$(key),n=field.valueAsNumber;
+  const severity=!Number.isFinite(n)||n<0?0:field.validity.rangeOverflow?1:
+   ['capacity','reach'].includes(key)&&!Number.isInteger(n)?2:3;
+  if(severity<3){
+   field.setAttribute('aria-invalid','true');
+   if(severity<priority){first=field;priority=severity}
+  }else field.removeAttribute('aria-invalid');
+  field.removeAttribute('aria-describedby');
+ }
+ if(first){
+  first.setAttribute('aria-describedby','error');
+  if(first.nextElementSibling!==$('error'))first.after($('error'));
+ }
+}
+function renderCalc(){markInvalidInputs();let x;try{x=FreeLaunch.calculate(vals());updateTicket(x);$('error').textContent='';store('values',vals())}catch(e){updateTicket(null);$('error').textContent=e.message;$('metrics').replaceChildren();$('calcNote').textContent='修正数据后重新计算';return}const items=[['计划订单',format(x.planned)],['预计流水',money(x.gross)],['预计净收款',money(x.net)],['预计贡献利润',money(x.contribution)],['目标所需订单',format(x.needed)],['目标所需触达',format(x.requiredReach)]];$('metrics').replaceChildren();for(const [label,v] of items){const d=document.createElement('div');d.className='metric';const s=document.createElement('span');s.textContent=label;const q=document.createElement('strong');q.textContent=v;d.append(s,q);$('metrics').append(d)}$('calcNote').textContent=x.needed===null||x.requiredReach===null?'当前单价、退款率或转化率使目标不可达。':x.capacityGap>0?T(`目标比交付容量多 ${x.capacityGap} 单。先验证产能，不应超额收款。`,`Your target exceeds capacity by ${x.capacityGap} orders. Check capacity before accepting payments.`):T(`理论订单 ${format(x.expected)}，计划 ${x.planned} 单。所有结果仅为情景测算。`,`Estimated demand ${format(x.expected)} · planned orders ${x.planned}. Scenario only.`)}
+$('reset').onclick=()=>{for(const [k,l,v] of specs)$(k).value=v;renderCalc()};for(const phase of [...new Set(PLAN.map(p=>p.phase))]){const o=document.createElement('option');o.value=phase;o.textContent=phase;$('filter').append(o)}function progress(){let n=PLAN.filter(p=>done.has(p.day)).length;$('count').textContent=n+T(' / 30 已完成',' / 30 complete');$('bar').style.width=(n/30*100)+'%';store('done',[...done])}function renderDays(){$('days').replaceChildren();for(const p of tasks().filter(p=>!$('filter').value||p.phase===$('filter').value)){const row=document.createElement('label');row.className='day';const cb=document.createElement('input');cb.type='checkbox';cb.checked=done.has(p.day);cb.setAttribute('aria-label',T('第'+p.day+'天 ','Day '+p.day+' ')+p.task);cb.onchange=()=>{cb.checked?done.add(p.day):done.delete(p.day);progress()};let day=document.createElement('b');day.textContent='D'+p.day;let ph=document.createElement('span');ph.className='phase';ph.textContent=phaseName(p.phase);let body=document.createElement('span');let title=document.createElement('b');title.textContent=p.task;
+ const desc=document.createElement('span');desc.className='desc';
+ const owner=document.createElement('span');owner.className='owner';
+ owner.textContent=T('负责人 · ','Owner · ')+p.owner+T('　验收 · ','　Evidence · ')+p.proof;
+ desc.append(p.action+' ',owner);body.append(title,desc);row.append(cb,day,ph,body);$('days').append(row)}progress()}$('filter').onchange=renderDays;$('clearProgress').onclick=()=>{if(confirm(T('清空本地 30 天完成记录？','Clear the 30-day checklist on this device?'))){done.clear();renderDays()}};function download(name,content,type){const a=document.createElement('a'),url=URL.createObjectURL(new Blob([content],{type}));a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}$('exportCalendar').onclick=()=>download('freelaunch-calendar.csv','\ufeff'+FreeLaunch.csv([T(['天','阶段','任务','操作','负责人','验收','完成'],['Day','Phase','Task','Action','Owner','Evidence','Done']),...tasks().map(p=>[p.day,phaseName(p.phase),p.task,p.action,p.owner,p.proof,done.has(p.day)?T('是','Yes'):T('否','No')])]),'text/csv;charset=utf-8');function renderChecks(){$('checks').replaceChildren();T(CHECKS,englishChecks).forEach((t,i)=>{const l=document.createElement('label');l.className='check';const cb=document.createElement('input');cb.type='checkbox';cb.checked=checked.has(i);cb.onchange=()=>{cb.checked?checked.add(i):checked.delete(i);store('checks',[...checked])};l.append(cb,document.createTextNode(t));$('checks').append(l)})}function generate(){let x;try{x=FreeLaunch.calculate(vals())}catch(e){$('prompt').value=T('请先修正测算参数：'+e.message,'Correct the forecast inputs first.');return false}let fields=['product','audience','deliverable','terms'].map(k=>$(k).value.trim()||T('待确认','To confirm'));if(siteUI.english){
+ $('prompt').value=`# FreeLaunch · Launch brief
+Product · ${fields[0]}
+Audience · ${fields[1]}
+Deliverables · ${fields[2]}
+Deadline and refunds · ${fields[3]}
+Model · ${englishModels[selected][0]}
+Assumptions · ${JSON.stringify(vals())}
+Orders · ${x.planned} / Net receipts · ${money(x.net)} / Contribution · ${money(x.contribution)} / Capacity gap · ${format(x.capacityGap)}
+
+Act as the launch manager. Validate demand, payments, costs and capacity. Assign owners and acceptance criteria with stop conditions per phase. Flag unknowns. Never fabricate evidence, orders, performance, pricing or dates. No mass messaging, forced sharing, automatic publishing or payments. Draft original channel copy, refund checks, risks and review metrics for human approval.
+
+${tasks().map(p=>`D${p.day} ${phaseName(p.phase)} · ${p.task} — ${p.action} (${p.owner} / ${p.proof})`).join('\n')}`;
+ return true;
+}
+$('prompt').value=`# FreeLaunch 发售任务书\n产品：${fields[0]}\n客群：${fields[1]}\n交付：${fields[2]}\n真实截止与退款：${fields[3]}\n模型：${MODELS[selected][0]}\n参数（假设）：${JSON.stringify(vals())}\n计划订单：${x.planned}；预计净收款：${format(x.net)}；贡献：${format(x.contribution)}；容量缺口：${format(x.capacityGap)}。\n\n你是发售项目经理。先验证需求、真实付费、成本和交付能力。将以下计划转成有责任人和验收标准的行动表，逐阶段检查是否应停止。所有缺失事实标为待确认，不虚构证据、订单、业绩、价格、期限。禁止群发骚扰或强制转发，不自动发布、收款。给出原创渠道草稿、退款条款待核验项、风险和复盘指标，由人审批。\n\n${PLAN.map(p=>`D${p.day} ${p.phase}｜${p.task}：${p.action}（${p.owner}；验收：${p.proof}）`).join('\n')}`;return true}$('generate').onclick=generate;$('exportPrompt').onclick=()=>{if(generate())download('freelaunch-ai-brief.md',$('prompt').value,'text/markdown;charset=utf-8')};renderModels();renderCalc();renderDays();renderChecks();
+addEventListener('site-language',()=>{renderCalc();renderDays();renderModels();renderChecks();if($('prompt').value)generate()});
 </script><script>(()=>{const button=document.getElementById('copy-wechat'),id=document.getElementById('wechat-id'),status=document.getElementById('wechat-status');button.addEventListener('click',async()=>{button.disabled=true;status.textContent='';try{if(!navigator.clipboard?.writeText)throw new Error('Clipboard unavailable');await navigator.clipboard.writeText(id.textContent);status.textContent='已复制微信号 AIPMAndy。'}catch{status.textContent='无法自动复制，请手动选中微信号 AIPMAndy。'}finally{button.disabled=false}})})();</script></body></html>
