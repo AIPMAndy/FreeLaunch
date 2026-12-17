@@ -4,6 +4,8 @@
 
 FreeLaunch 是一个独立原创的免费产品发售手册与离线工具箱，面向个人 IP、知识创作者、独立开发者、小微企业和 B2B 服务商。它不是任何付费课程的电子版，也不声称复刻未获得的正文。
 
+**English:** FreeLaunch is a free launch-planning handbook and offline toolkit for creators, independent developers and small businesses. Model demand, unit economics and delivery capacity before taking orders.
+
 ## 5 分钟上手
 
 1. 打开 `index.html`（无需注册、无需 API Key）。
@@ -33,6 +35,8 @@ FreeLaunch 是一个独立原创的免费产品发售手册与离线工具箱，
 ## 关于项目
 
 AI 酋长 Andy · 星觉科技 · AI 醒觉社
-个人官网：https://metaver.vip/ · 微信：AIPMAndy · GitHub：https://github.com/AIPMAndy
+个人官网：https://metaver.vip/ · 公司官网：https://www.a6no1.cn/ · 微信：AIPMAndy · GitHub：https://github.com/AIPMAndy
 
-原创代码 MIT License；原创文档 CC BY 4.0；第三方文献及标识不在授权范围内。本项目不保证销售额、收入或投资回报。
+需要个人 AI + IP 陪跑或企业 AI + IP 获客支持，可在[公司官网](https://www.a6no1.cn/)查看服务与交付边界。手册和离线工具可独立使用。
+
+原创代码 [MIT License](LICENSE)；原创文档 [CC BY 4.0](docs/LICENSE.md)；第三方文献及标识不在授权范围内。本项目不保证销售额、收入或投资回报。
