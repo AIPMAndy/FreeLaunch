@@ -1,20 +1,20 @@
 # FreeLaunch
 
-> 免费的中英文发售测算工具和 30 天执行手册。可在浏览器中试算订单和交付能力，无需登录。演示结果均为假设。
+> [FreeLaunch 在线版](https://aipmandy.github.io/FreeLaunch/)提供免费的中英文发售测算工具和 30 天执行手册。可在浏览器中试算订单和交付能力，无需登录。演示结果均为假设。
 
 ## 使用步骤
 
-- [选择发售模型](https://aipmandy.github.io/FreeLaunch/#models) 从 8 种方式中选择适合当前阶段的一种。所选模型会写入任务书。
-- [测算订单与成本](https://aipmandy.github.io/FreeLaunch/#calc) 填写触达人数、各环节比例、单价、预计退款率、成本和交付上限。计划订单取预计订单向下取整与交付上限中的较小值。
-- [核对演示结果](https://aipmandy.github.io/FreeLaunch/#worked-example) 默认触达 1,000 人，依次乘以 10%、60% 和 20%，得到 12 单。单价 400 元，预计退款率 5%，预计净收款 4,560 元。扣除每单 100 元和固定成本 500 元，预计贡献利润为 2,860 元。只将交付上限改为 2 单，预计净收款变为 760 元，预计贡献利润变为 60 元。
-- [30 天日历](https://aipmandy.github.io/FreeLaunch/#calendar) 按阶段查看任务、负责人和验收材料，勾选实际完成的任务，导出 CSV。进度保存在当前浏览器。
-- [AI 发售官](https://aipmandy.github.io/FreeLaunch/#ai) 填写产品、客群、交付和退款说明，生成可复制的任务书。工具不会自动发布、联系客户或收款。
-- [研究与实战手册](https://aipmandy.github.io/FreeLaunch/#docs) 查阅中文操作手册、提示词、审核清单和规划示例。
+- [选择发售模型](https://aipmandy.github.io/FreeLaunch/?lang=zh#models) 从 8 种方式中选择适合当前阶段的一种。所选模型会写入任务书。
+- [测算订单与成本](https://aipmandy.github.io/FreeLaunch/?lang=zh#calc) 填写触达人数、各环节比例、单价、预计退款率、成本和交付上限。计划订单取预计订单向下取整与交付上限中的较小值。
+- [核对演示结果](https://aipmandy.github.io/FreeLaunch/?lang=zh#worked-example) 浏览器会保留上次输入。复现示例前，请先另存自己的参数，再在测算区点击“恢复演示参数”，这会覆盖当前输入。默认交付上限为 30 单。触达 1,000 人，依次乘以 10%、60% 和 20%，得到 12 单。单价 400 元，预计退款率 5%，预计净收款 4,560 元。扣除每单 100 元和固定成本 500 元，预计贡献利润为 2,860 元。只将交付上限改为 2 单，预计净收款变为 760 元，预计贡献利润变为 60 元。
+- [30 天日历](https://aipmandy.github.io/FreeLaunch/?lang=zh#calendar) 按阶段查看任务、负责人和验收材料，勾选实际完成的任务，导出 CSV。进度保存在当前浏览器。
+- [AI 发售官](https://aipmandy.github.io/FreeLaunch/?lang=zh#ai) 填写产品、客群、交付和退款说明，生成可复制的任务书。工具不会自动发布、联系客户或收款。
+- [研究与实战手册](https://aipmandy.github.io/FreeLaunch/?lang=zh#docs) 查阅中文操作手册、提示词、审核清单和规划示例。
 
 ## English
 
 - [Launch calculator and 30-day plan](https://aipmandy.github.io/FreeLaunch/?lang=en) Choose a launch model, test expected demand against delivery capacity, export a calendar and generate a brief.
-- [Worked example](https://aipmandy.github.io/FreeLaunch/?lang=en#worked-example) The default scenario yields 12 planned orders. Reducing capacity to 2 lowers estimated net receipts from ¥4,560 to ¥760 and contribution from ¥2,860 to ¥60. These are hypothetical figures.
+- [Worked example](https://aipmandy.github.io/FreeLaunch/?lang=en#worked-example) The calculator remembers your inputs. Save a copy before clicking “Reset example” in the [calculator](https://aipmandy.github.io/FreeLaunch/?lang=en#calc). This restores the default capacity of 30 and yields 12 planned orders. Reducing capacity to 2 lowers estimated net receipts from ¥4,560 to ¥760 and contribution from ¥2,860 to ¥60. These are hypothetical figures.
 
 ## 引用说明
 

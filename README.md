@@ -6,10 +6,10 @@ FreeLaunch 是一个独立原创的免费产品发售手册与离线工具箱，
 
 ## 5 分钟上手
 
-1. 打开 `index.html`（无需注册、无需 API Key）。
+1. [在线试用 FreeLaunch](https://aipmandy.github.io/FreeLaunch/)，或下载仓库后双击 `index.html` 离线使用。两种方式均无需注册或 API Key。
 2. 选择发售模型，填写目标客群、产品、售价、线索漏斗、成本、最大交付数量。
 3. 查看净收款、贡献利润、产能缺口；导出发售日历与 AI 任务指令。
-4. 使用 `templates/` 登记访谈、线索、订单和实验。只使用获得授权的联系信息，不把个人信息提交到公共仓库。
+4. 使用 [CSV 模板](templates/) 登记访谈、线索、订单和实验。只使用获得授权的联系信息，不把个人信息提交到公共仓库。
 5. 先小规模交付，达成验收标准再扩大。每周复盘而不是追逐流水。
 
 ## 项目内容
@@ -28,7 +28,7 @@ FreeLaunch 是一个独立原创的免费产品发售手册与离线工具箱，
 
 ## 本地验证
 
-`node tests/core.test.cjs`（Node.js 18+，无依赖）。`index.html` 可双击运行。发布到 GitHub Pages 时在 Settings → Pages 选择 `main` 分支根目录。仓库与 Pages 链接仅在实际创建、开启后生效。
+`node tests/core.test.cjs`（Node.js 18+，无依赖）。`index.html` 可双击运行。发布到 GitHub Pages 时在 Settings → Pages 选择 `main` 分支根目录。
 
 ## 关于项目
 
