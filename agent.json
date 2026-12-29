@@ -1,0 +1,67 @@
+{
+  "product": "FreeLaunch",
+  "format": "Read-only task example. This file is static JSON. No upload or API endpoint.",
+  "pages": {
+    "zh": "https://aipmandy.github.io/FreeLaunch/",
+    "en": "https://aipmandy.github.io/FreeLaunch/en/"
+  },
+  "task": {
+    "zh": "https://aipmandy.github.io/FreeLaunch/#calc",
+    "en": "https://aipmandy.github.io/FreeLaunch/en/#calc"
+  },
+  "loginRequired": false,
+  "execution": {
+    "mode": "Read the public source and reproduce the example locally. For the interactive path use JavaScript in a fresh browser profile.",
+    "action": "calculate",
+    "checkSelector": "#breakpoint",
+    "boundary": "Do not save, submit, import, contact anyone or use private data. The UI may remember preferences or inputs on this device."
+  },
+  "inputs": {
+    "reach": 1000,
+    "intent": 10,
+    "qualified": 60,
+    "pay": 20,
+    "price": 400,
+    "refund": 5,
+    "unitCost": 100,
+    "fixed": 500,
+    "capacity": 1,
+    "target": 10000
+  },
+  "expected": {
+    "currency": "CNY",
+    "expected": 12,
+    "planned": 1,
+    "net": 380,
+    "contribution": -220,
+    "breakEven": 2,
+    "sales": null
+  },
+  "sources": [
+    "https://aipmandy.github.io/FreeLaunch/core.js",
+    "https://aipmandy.github.io/FreeLaunch/#worked-example"
+  ],
+  "instructions": {
+    "zh": {
+      "question": "最多只能交付一单，还能保本吗？",
+      "answer": "按演示参数把交付上限改为 1 单，预计需求为 12 单，计划交付 1 单，预计净收款 380 元，贡献利润为 −220 元。至少交付 2 单才保本。这些都是假设，未发生交易。",
+      "steps": "触达 1,000 人，意向率 10%，合格率 60%，付款率 20%。每单 400 元，退款率 5%，每单成本 100 元，固定成本 500 元。每单贡献 280 元。",
+      "error": "人数或容量有小数，比例超出 0 到 100，或输入为空。",
+      "recovery": "使用非负整数人数和容量，按百分数填写比例。用空白工作区复算，保留自己的输入。",
+      "next": "在实际接单前核对履约和退款成本。只有真实订单与对账记录能证明收入。",
+      "sourceLabel": "本地计算公式",
+      "actionLabel": "打开测算器"
+    },
+    "en": {
+      "question": "Can a launch break even with room for one order?",
+      "answer": "With the demo assumptions and capacity set to 1, demand is 12 orders. One planned order yields ¥380 after expected refunds and −¥220 contribution. Break-even takes 2 orders. These are estimates with no sales recorded.",
+      "steps": "Use reach 1,000, intent 10%, qualification 60%, payment 20%, price ¥400, refunds 5%, variable cost ¥100 and fixed costs ¥500. Contribution per order is ¥280.",
+      "error": "Fractional reach or capacity, percentages outside 0–100, or blank fields.",
+      "recovery": "Use nonnegative whole numbers for reach and capacity and enter percentages as numbers. Use a fresh workspace to preserve saved inputs.",
+      "next": "Review delivery and refund costs before taking orders. Only reconcile revenue against real order and payment records.",
+      "sourceLabel": "Calculator source",
+      "actionLabel": "Open the calculator"
+    }
+  },
+  "guide": "https://aipmandy.github.io/FreeLaunch/llms.txt"
+}

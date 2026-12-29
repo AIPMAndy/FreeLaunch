@@ -6,6 +6,14 @@ FreeLaunch 是一个独立原创的免费产品发售手册与离线工具箱，
 
 **English:** FreeLaunch is a free launch-planning handbook and offline toolkit for creators, independent developers and small businesses. Model demand, unit economics and delivery capacity before taking orders.
 
+## 可复核示例 · Reproducible example
+
+[English](https://aipmandy.github.io/FreeLaunch/en/) · [中文](https://aipmandy.github.io/FreeLaunch/) · [Agent JSON](agent.json) · [AI 导读](llms.txt)
+
+最多只能交付一单，还能保本吗？ 按演示参数把交付上限改为 1 单，预计需求为 12 单，计划交付 1 单，预计净收款 380 元，贡献利润为 −220 元。至少交付 2 单才保本。这些都是假设，未发生交易。
+
+Can a launch break even with room for one order? With the demo assumptions and capacity set to 1, demand is 12 orders. One planned order yields ¥380 after expected refunds and −¥220 contribution. Break-even takes 2 orders. These are estimates with no sales recorded. [Try the example](https://aipmandy.github.io/FreeLaunch/en/#calc).
+
 ## 5 分钟上手
 
 1. [在线试用 FreeLaunch](https://aipmandy.github.io/FreeLaunch/)，或下载仓库后双击 `index.html` 离线使用。两种方式均无需注册或 API Key。

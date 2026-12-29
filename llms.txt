@@ -1,5 +1,14 @@
 # FreeLaunch
 
+## Reproduce one task / 复核一个示例
+
+[English](https://aipmandy.github.io/FreeLaunch/en/) · [中文](https://aipmandy.github.io/FreeLaunch/) · [agent.json](https://aipmandy.github.io/FreeLaunch/agent.json)
+
+- [Can a launch break even with room for one order?](https://aipmandy.github.io/FreeLaunch/en/#calc) With the demo assumptions and capacity set to 1, demand is 12 orders. One planned order yields ¥380 after expected refunds and −¥220 contribution. Break-even takes 2 orders. These are estimates with no sales recorded. Use reach 1,000, intent 10%, qualification 60%, payment 20%, price ¥400, refunds 5%, variable cost ¥100 and fixed costs ¥500. Contribution per order is ¥280.
+- [最多只能交付一单，还能保本吗？](https://aipmandy.github.io/FreeLaunch/#calc) 按演示参数把交付上限改为 1 单，预计需求为 12 单，计划交付 1 单，预计净收款 380 元，贡献利润为 −220 元。至少交付 2 单才保本。这些都是假设，未发生交易。 触达 1,000 人，意向率 10%，合格率 60%，付款率 20%。每单 400 元，退款率 5%，每单成本 100 元，固定成本 500 元。每单贡献 280 元。
+- [Calculator source](https://aipmandy.github.io/FreeLaunch/core.js) · Review delivery and refund costs before taking orders. Only reconcile revenue against real order and payment records.
+- Read-only example. No login or remote API required. Read the static example without JavaScript, or use a fresh browser for the interactive steps. The tool may remember settings locally.
+
 > [FreeLaunch 在线版](https://aipmandy.github.io/FreeLaunch/)提供免费的中英文发售测算工具和 30 天执行手册。可在浏览器中试算订单和交付能力，无需登录。演示结果均为假设。
 
 ## 使用步骤
@@ -13,8 +22,8 @@
 
 ## English
 
-- [Launch calculator and 30-day plan](https://aipmandy.github.io/FreeLaunch/?lang=en) Choose a launch model, test expected demand against delivery capacity, export a calendar and generate a brief.
-- [Worked example](https://aipmandy.github.io/FreeLaunch/?lang=en#worked-example) The calculator remembers your inputs. Save a copy before clicking “Reset example” in the [calculator](https://aipmandy.github.io/FreeLaunch/?lang=en#calc). This restores the default capacity of 30 and yields 12 planned orders. Reducing capacity to 2 lowers estimated net receipts from ¥4,560 to ¥760 and contribution from ¥2,860 to ¥60. These are hypothetical figures.
+- [Launch calculator and 30-day plan](https://aipmandy.github.io/FreeLaunch/en/) Choose a launch model, test expected demand against delivery capacity, export a calendar and generate a brief.
+- [Worked example](https://aipmandy.github.io/FreeLaunch/en/#worked-example) The calculator remembers your inputs. Save a copy before clicking “Reset example” in the [calculator](https://aipmandy.github.io/FreeLaunch/en/#calc). This restores the default capacity of 30 and yields 12 planned orders. Reducing capacity to 2 lowers estimated net receipts from ¥4,560 to ¥760 and contribution from ¥2,860 to ¥60. These are hypothetical figures.
 
 ## 引用说明
 
