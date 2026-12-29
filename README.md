@@ -34,7 +34,7 @@ FreeLaunch 是一个独立原创的免费产品发售手册与离线工具箱，
 
 ## 关于项目
 
-AI 酋长 Andy · 星觉科技 · AI 醒觉社
+AI酋长Andy · 星觉科技 · AI 醒觉社
 个人官网：https://metaver.vip/ · 公司官网：https://www.a6no1.cn/ · 微信：AIPMAndy · GitHub：https://github.com/AIPMAndy
 
 需要个人 AI + IP 陪跑或企业 AI + IP 获客支持，可在[公司官网](https://www.a6no1.cn/)查看服务与交付边界。手册和离线工具可独立使用。
